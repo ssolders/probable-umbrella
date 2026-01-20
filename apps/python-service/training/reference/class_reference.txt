@@ -1,0 +1,45 @@
+Blueprint Symbol Class Reference
+==================================================
+
+Use this as a reference when annotating symbols.
+Match the symbol shape and label code to the class ID.
+
+ID  | Class Name                | Symbol Shape        | Swedish Label
+--------------------------------------------------------------------------------
+0   | outlet_2way_recessed      | Filled rectangle    | 2-VÄGSUTTAG INFÄLLT
+1   | outlet_2way               | U-shape             | 2-VÄGSUTTAG
+2   | outlet_1way               | U-shape with 1      | 1-VÄGSUTTAG
+3   | outlet_4way               | U-shape with 4      | 4-VÄGSUTTAG
+4   | outlet_2way_vu            | U-shape with VU     | VU 2-VÄGSUTTAG
+5   | outlet_speaker_h          | U-shape with H      | H HÖGTALARE
+6   | outlet_sensor_bl          | U-shape with BL     | BL SENSORBLANDARE
+7   | outlet_cleaning_s         | U-shape with S      | S STÄD
+8   | outlet_fridge_k           | U-shape with K      | K KYL
+9   | outlet_timer_t            | U-shape with T      | T TIMER
+10  | outlet_bench_b            | U-shape with B      | B BÄNK
+11  | outlet_microwave_m        | U-shape with M      | M MIKRO
+12  | outlet_rangehood_f        | U-shape with F      | F SPISFLÄKT
+13  | outlet_coffee_km          | U-shape with KM     | KM KAFFEMASKIN
+14  | outlet_dishwasher_dm      | U-shape with DM     | DM DISKMASKIN
+15  | outlet_service_su         | U-shape with SU     | SU SERVICE
+16  | outlet_handlamp_hl        | U-shape with HL     | HL HANDLAMPA
+17  | outlet_hairdryer_ht       | U-shape with HT     | HT HÅRTORK
+18  | outlet_ozone_oz           | U-shape with OZ     | OZ OZON
+19  | outlet_stove_px           | U-shape with PX     | PX SPIS/PERILEX
+20  | outlet_cee_3n16a          | Special symbol      | 3N/16A CEE
+21  | switch_door_da            | Circle with line, DA| DA DÖRRAUTOMATIK
+22  | switch_basket_bk          | Circle with line, BK| BK BASKETKORG
+23  | switch_shotclock_sk       | Circle with line, SK| SK SKOTTKLOCKA
+24  | switch_dryer_tt           | Circle with line, TT| TT TORKTUMLARE
+25  | switch_washer_tm          | Circle with line, TM| TM TVÄTTMASKIN
+26  | switch_blinds_ja          | Circle with line, JA| JA JALUSI
+27  | switch_curtainheater_rv   | Circle with line, RV| RV RIDÅVÄRMARE
+28  | floorbox_g1               | Box with G1         | G1 GOLVBOX
+29  | control_niche_mn1         | Box with MN1        | MN1 MANÖVERNISCH
+30  | emergency_solar_nbd       | Box with NBD        | NBD NÖDBRYTDON
+31  | controlbox_curtain_srv    | Box with SRV        | SRV STYRBOX
+32  | smartlock_s               | Box with S          | S SMARTLOCK
+33  | smartlock_p               | Box with P          | P SMARTLOCK
+34  | sensor_humidity_f         | Pentagon with F     | F FUKTGIVARE
+35  | sensor_temp_t             | Pentagon with T     | T TEMPGIVARE
+36  | junction_box              | Kxx label           | Kxx JUNCTION

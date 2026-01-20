@@ -1,0 +1,11 @@
+{
+  "name": "probable-umbrella",
+  "private": true,
+  "scripts": {
+    "debug": "./debug.sh",
+    "dev": "bun run dev:frontend",
+    "dev:frontend": "cd apps/frontend && bun run dev",
+    "dev:python": "cd apps/python-service && uvicorn app.main:app --reload --port 5001",
+    "build:frontend": "cd apps/frontend && bun run build"
+  }
+}

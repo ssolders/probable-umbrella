@@ -1,0 +1,18 @@
+services:
+  python-service:
+    build:
+      context: ./apps/python-service
+      dockerfile: Dockerfile
+    container_name: probable-umbrella-detection
+    environment:
+      MODEL_NAME: yolov8n.pt
+      CONFIDENCE_THRESHOLD: "0.25"
+    ports:
+      - "5001:5001"
+    volumes:
+      - ./apps/python-service/models:/app/models
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5001/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3

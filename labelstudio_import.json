@@ -1,0 +1,3836 @@
+[
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r00_c00.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 76.1904884160368,
+              "y": 97.20670391061452,
+              "width": 3.3677814432245157,
+              "height": 2.7932960893854784,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r00_c01.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 83.41158059467918,
+              "y": 38.55588906847276,
+              "width": 1.7996870109546137,
+              "height": 4.605556838297538,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 42.95774647887324,
+              "y": 93.26432181431026,
+              "width": 5.556233723958336,
+              "height": 6.7356781856897365,
+              "rotation": 0,
+              "rectanglelabels": [
+                "3N/16A CEE-UTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 50.39123630672926,
+              "y": 97.9065650735011,
+              "width": 2.6610850541617808,
+              "height": 2.0934349264988867,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 69.87480438184663,
+              "y": 93.58013289207008,
+              "width": 3.443557667620311,
+              "height": 6.419867107929917,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r00_c02.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 17.99687010954617,
+              "y": 40.649323994971645,
+              "width": 3.990610328638496,
+              "height": 5.8616177941968814,
+              "rotation": 0,
+              "rectanglelabels": [
+                "TM TVÄTTMASKIN"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 7.668231611893583,
+              "y": 40.509761666538395,
+              "width": 3.3646322378716746,
+              "height": 6.001180122630132,
+              "rotation": 0,
+              "rectanglelabels": [
+                "TT TORKTUMLARE"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 58.45070422535211,
+              "y": 67.58485338259061,
+              "width": 3.2863849765258237,
+              "height": 5.3033684804638455,
+              "rotation": 0,
+              "rectanglelabels": [
+                "B BÄNKUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 59.937402190923315,
+              "y": 42.1845096077375,
+              "width": 1.7214397496087699,
+              "height": 4.465994509864281,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 15.426029000985869,
+              "y": 93.99441340782121,
+              "width": 2.7406650509365758,
+              "height": 5.5865921787709425,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 69.76950172527113,
+              "y": 63.40782122905028,
+              "width": 2.8189697666776254,
+              "height": 4.329608938547487,
+              "rotation": 0,
+              "rectanglelabels": [
+                "BL SENSORBLANDARE"
+              ]
+            }
+          },
+          {
+            "id": "result_6",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 88.32771935589878,
+              "y": 90.5027932960894,
+              "width": 3.680321639829117,
+              "height": 5.02793296089385,
+              "rotation": 0,
+              "rectanglelabels": [
+                "HT HÅRTORK"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r00_c03.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 16.97965571205008,
+              "y": 63.15554529361963,
+              "width": 3.912363067292645,
+              "height": 4.326432181431024,
+              "rotation": 0,
+              "rectanglelabels": [
+                "BL SENSORBLANDARE"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 27.699530516431924,
+              "y": 63.01598296518637,
+              "width": 3.912363067292645,
+              "height": 4.465994509864288,
+              "rotation": 0,
+              "rectanglelabels": [
+                "BL SENSORBLANDARE"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 93.66197183098592,
+              "y": 62.87642063675312,
+              "width": 3.4428794992175256,
+              "height": 4.326432181431009,
+              "rotation": 0,
+              "rectanglelabels": [
+                "BL SENSORBLANDARE"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 80.67292644757433,
+              "y": 63.15554529361962,
+              "width": 3.990610328638496,
+              "height": 4.047307524564495,
+              "rotation": 0,
+              "rectanglelabels": [
+                "BL SENSORBLANDARE"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 70.5790297339593,
+              "y": 62.59729597988659,
+              "width": 3.3646322378716746,
+              "height": 4.884681495164067,
+              "rotation": 0,
+              "rectanglelabels": [
+                "BL SENSORBLANDARE"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 71.67449139280126,
+              "y": 89.95151235280534,
+              "width": 3.3646322378716746,
+              "height": 5.163806152030574,
+              "rotation": 0,
+              "rectanglelabels": [
+                "HT HÅRTORK"
+              ]
+            }
+          },
+          {
+            "id": "result_6",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 45.070422535211264,
+              "y": 90.64932399497164,
+              "width": 3.8341158059467877,
+              "height": 4.326432181431045,
+              "rotation": 0,
+              "rectanglelabels": [
+                "HT HÅRTORK"
+              ]
+            }
+          },
+          {
+            "id": "result_7",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 17.91862284820031,
+              "y": 90.5097616665384,
+              "width": 3.8341158059467944,
+              "height": 4.745119166730802,
+              "rotation": 0,
+              "rectanglelabels": [
+                "HT HÅRTORK"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r00_c04.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 20.031298904538342,
+              "y": 63.258421201159585,
+              "width": 3.4428794992175256,
+              "height": 4.047307524564495,
+              "rotation": 0,
+              "rectanglelabels": [
+                "BL SENSORBLANDARE"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r00_c05.png"
+    },
+    "predictions": []
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r01_c00.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 89.12363067292645,
+              "y": 11.899484337720306,
+              "width": 3.3646322378716604,
+              "height": 3.628620539264732,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r01_c01.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 60.01564945226917,
+              "y": 32.41514661740937,
+              "width": 3.1298904538341143,
+              "height": 4.884681495164067,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r01_c02.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 25.899843505477303,
+              "y": 8.68955078375535,
+              "width": 2.5821596244131513,
+              "height": 5.024243823597324,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 65.02347417840375,
+              "y": 10.085174068087941,
+              "width": 3.7558685446009434,
+              "height": 6.001180122630135,
+              "rotation": 0,
+              "rectanglelabels": [
+                "DA DÖRRAUTOMATIK"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 38.49765258215962,
+              "y": 87.82139100541318,
+              "width": 4.851330203442885,
+              "height": 6.698991764796432,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 89.04538341158059,
+              "y": 88.51920264757946,
+              "width": 2.97339593114242,
+              "height": 5.582493137330346,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 52.03442879499218,
+              "y": 48.325252058800885,
+              "width": 3.677621283255071,
+              "height": 6.140742451063389,
+              "rotation": 0,
+              "rectanglelabels": [
+                "BL SENSORBLANDARE"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r01_c03.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 37.8716744913928,
+              "y": 48.325252058800885,
+              "width": 3.912363067292645,
+              "height": 4.884681495164067,
+              "rotation": 0,
+              "rectanglelabels": [
+                "BL SENSORBLANDARE"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 86.77621283255087,
+              "y": 48.185689730367635,
+              "width": 3.599374021909213,
+              "height": 5.442930808897096,
+              "rotation": 0,
+              "rectanglelabels": [
+                "BL SENSORBLANDARE"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 74.4131455399061,
+              "y": 10.085174068087941,
+              "width": 2.5039123630673004,
+              "height": 5.02424382359732,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 0,
+              "y": 48.249655087715496,
+              "width": 2.6604068857589986,
+              "height": 5.93721476528227,
+              "rotation": 0,
+              "rectanglelabels": [
+                "BL SENSORBLANDARE"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 48.59154929577465,
+              "y": 88.24007799071295,
+              "width": 4.538341158059467,
+              "height": 5.722055465763617,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 97.1830985915493,
+              "y": 88.51920264757948,
+              "width": 2.3474178403755843,
+              "height": 4.88468149516406,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r01_c04.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 37.63693270735525,
+              "y": 26.693091151645753,
+              "width": 3.677621283255086,
+              "height": 6.838554093229689,
+              "rotation": 0,
+              "rectanglelabels": [
+                "DA DÖRRAUTOMATIK"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 36.61971830985916,
+              "y": 72.88822186305447,
+              "width": 3.8341158059467877,
+              "height": 5.442930808897103,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 45.38341158059468,
+              "y": 2.1301213473921794,
+              "width": 3.3646322378716675,
+              "height": 4.186869852997767,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r01_c05.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 7.433489827856025,
+              "y": 83.35539649554889,
+              "width": 2.816901408450704,
+              "height": 3.0703712255316873,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r02_c00.png"
+    },
+    "predictions": []
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r02_c01.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 69.87480438184662,
+              "y": 44.41750686266963,
+              "width": 3.4428794992175398,
+              "height": 5.024243823597324,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 91.78403755868545,
+              "y": 6.735678185689722,
+              "width": 1.5649452269170467,
+              "height": 5.024243823597323,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 91.94053208137716,
+              "y": 81.40152389748326,
+              "width": 1.4866979655712242,
+              "height": 5.163806152030574,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r02_c02.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 29.7339593114241,
+              "y": 87.96095333384642,
+              "width": 5.164319248826288,
+              "height": 4.745119166730817,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 66.1189358372457,
+              "y": 88.24007799071295,
+              "width": 4.538341158059467,
+              "height": 5.024243823597317,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 76.83881064162755,
+              "y": 87.96095333384642,
+              "width": 4.7730829420970196,
+              "height": 5.442930808897103,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 92.56651017214398,
+              "y": 23.483157597680798,
+              "width": 3.912363067292631,
+              "height": 5.442930808897096,
+              "rotation": 0,
+              "rectanglelabels": [
+                "HT HÅRTORK"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 45.22691705790297,
+              "y": 23.762282254547316,
+              "width": 2.895148669796555,
+              "height": 4.884681495164063,
+              "rotation": 0,
+              "rectanglelabels": [
+                "HT HÅRTORK"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r02_c03.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 45.070422535211264,
+              "y": 23.483157597680794,
+              "width": 2.582159624413144,
+              "height": 5.303368480463838,
+              "rotation": 0,
+              "rectanglelabels": [
+                "HT HÅRTORK"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 92.80125195618155,
+              "y": 23.483157597680794,
+              "width": 3.8341158059468086,
+              "height": 5.303368480463838,
+              "rotation": 0,
+              "rectanglelabels": [
+                "HT HÅRTORK"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 12.519561815336461,
+              "y": 87.4027040201134,
+              "width": 4.851330203442881,
+              "height": 6.001180122630117,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 23.395931142410014,
+              "y": 87.96095333384642,
+              "width": 4.460093896713612,
+              "height": 4.465994509864288,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 59.38967136150236,
+              "y": 87.82139100541318,
+              "width": 4.616588419405318,
+              "height": 5.163806152030574,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 70.26604068857591,
+              "y": 87.82139100541319,
+              "width": 4.694835680751183,
+              "height": 4.745119166730802,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r02_c04.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 16.19718309859155,
+              "y": 44.83619384796941,
+              "width": 3.5211267605633765,
+              "height": 5.8616177941968814,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 16.19718309859155,
+              "y": 5.898304215090171,
+              "width": 3.2081377151799657,
+              "height": 6.838554093229689,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 16.275430359937403,
+              "y": 80.98283691218349,
+              "width": 3.3646322378716746,
+              "height": 6.140742451063403,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 5.868544600938967,
+              "y": 86.2862053926473,
+              "width": 5.320813771517996,
+              "height": 7.257241078529475,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r02_c05.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 25.978090766823158,
+              "y": 55.30336848046383,
+              "width": 2.347417840375588,
+              "height": 9.21111367659509,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S SMARTLOCK"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 6.181533646322378,
+              "y": 43.30100823520357,
+              "width": 2.8951486697965567,
+              "height": 5.442930808897096,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r03_c00.png"
+    },
+    "predictions": []
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r03_c01.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 54.303599374021914,
+              "y": 45.11531850483594,
+              "width": 7.824726134585283,
+              "height": 5.4429308088970885,
+              "rotation": 0,
+              "rectanglelabels": [
+                "3N/16A CEE-UTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 59.859154929577464,
+              "y": 51.81431026963238,
+              "width": 1.486697965571203,
+              "height": 4.745119166730802,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 60.641627543035995,
+              "y": 88.51920264757948,
+              "width": 3.0516431924882568,
+              "height": 4.326432181431031,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 91.86228482003129,
+              "y": 69.53872598065625,
+              "width": 2.5821596244131513,
+              "height": 4.88468149516406,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r03_c02.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 30.04694835680752,
+              "y": 87.82139100541318,
+              "width": 5.242566510172146,
+              "height": 5.4429308088970885,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 65.96244131455398,
+              "y": 87.82139100541318,
+              "width": 5.007824726134601,
+              "height": 5.4429308088970885,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 77.77777777777779,
+              "y": 88.51920264757946,
+              "width": 4.929577464788736,
+              "height": 3.6286205392647446,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r03_c03.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 23.31768388106416,
+              "y": 88.10051566227968,
+              "width": 4.616588419405321,
+              "height": 4.186869852997759,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 12.597809076682315,
+              "y": 87.4027040201134,
+              "width": 4.929577464788734,
+              "height": 5.722055465763617,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 59.31142410015649,
+              "y": 87.4027040201134,
+              "width": 4.773082942097027,
+              "height": 5.4429308088970885,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 70.18779342723005,
+              "y": 88.10051566227969,
+              "width": 4.694835680751169,
+              "height": 4.605556838297545,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r03_c04.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 16.275430359937403,
+              "y": 19.854537058416067,
+              "width": 3.3646322378716746,
+              "height": 4.465994509864284,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 6.181533646322379,
+              "y": 87.4027040201134,
+              "width": 4.694835680751174,
+              "height": 5.024243823597303,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 18.30985915492958,
+              "y": 72.7486595346212,
+              "width": 3.1298904538341112,
+              "height": 4.326432181431045,
+              "rotation": 0,
+              "rectanglelabels": [
+                "SU SERVICEUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 37.32394366197183,
+              "y": 76.09815541701941,
+              "width": 3.286384976525816,
+              "height": 4.884681495164074,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 65.33646322378716,
+              "y": 31.57777264680982,
+              "width": 2.4256651017214494,
+              "height": 5.5824931373303635,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 64.7887323943662,
+              "y": 19.43585007311629,
+              "width": 3.6776212832550783,
+              "height": 3.7681828676979876,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_6",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 71.90923317683881,
+              "y": 31.99645963210959,
+              "width": 3.5211267605633765,
+              "height": 8.652864362862054,
+              "rotation": 0,
+              "rectanglelabels": [
+                "JA JALUSI"
+              ]
+            }
+          },
+          {
+            "id": "result_7",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 95.38341158059468,
+              "y": 64.09579517175916,
+              "width": 2.973395931142406,
+              "height": 7.536365735395989,
+              "rotation": 0,
+              "rectanglelabels": [
+                "KM KAFFEMASKIN"
+              ]
+            }
+          },
+          {
+            "id": "result_8",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 91.39280125195619,
+              "y": 64.37491982862566,
+              "width": 2.34741784037557,
+              "height": 7.536365735395989,
+              "rotation": 0,
+              "rectanglelabels": [
+                "T TIMERUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_9",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 88.73239436619717,
+              "y": 63.956232843325886,
+              "width": 2.4256651017214494,
+              "height": 7.955052720695768,
+              "rotation": 0,
+              "rectanglelabels": [
+                "B BÄNKUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_10",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 83.48982785602503,
+              "y": 64.51448215705891,
+              "width": 2.895148669796555,
+              "height": 7.536365735395989,
+              "rotation": 0,
+              "rectanglelabels": [
+                "M MIKRO"
+              ]
+            }
+          },
+          {
+            "id": "result_11",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 73.0829420970266,
+              "y": 64.2353575001924,
+              "width": 2.738654147104853,
+              "height": 7.257241078529475,
+              "rotation": 0,
+              "rectanglelabels": [
+                "PX PERILEX SPIS"
+              ]
+            }
+          },
+          {
+            "id": "result_12",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 70.18779342723005,
+              "y": 64.65404448549221,
+              "width": 2.582159624413137,
+              "height": 7.257241078529461,
+              "rotation": 0,
+              "rectanglelabels": [
+                "F SPISFLÄKT"
+              ]
+            }
+          },
+          {
+            "id": "result_13",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 67.52738654147106,
+              "y": 64.51448215705892,
+              "width": 2.2691705790297334,
+              "height": 7.257241078529475,
+              "rotation": 0,
+              "rectanglelabels": [
+                "T TIMERUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_14",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 64.9452269170579,
+              "y": 64.09579517175916,
+              "width": 2.34741784037557,
+              "height": 7.536365735395989,
+              "rotation": 0,
+              "rectanglelabels": [
+                "B BÄNKUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_15",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 52.816901408450704,
+              "y": 64.2353575001924,
+              "width": 2.582159624413144,
+              "height": 7.536365735395989,
+              "rotation": 0,
+              "rectanglelabels": [
+                "K KYL"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r03_c05.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 0.2347417840375586,
+              "y": 64.79360681392544,
+              "width": 3.2081377151799693,
+              "height": 6.838554093229704,
+              "rotation": 0,
+              "rectanglelabels": [
+                "DM DISKMASKIN"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 7.511737089201878,
+              "y": 19.43585007311629,
+              "width": 2.5039123630672933,
+              "height": 3.4890582108314696,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 7.981220657276995,
+              "y": 31.996459632109588,
+              "width": 2.4256651017214397,
+              "height": 2.79124656866518,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r04_c00.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 84.27230046948357,
+              "y": 71.0372251725288,
+              "width": 2.5039123630673004,
+              "height": 2.5121219117986584,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 91.47104851330205,
+              "y": 71.17678750096206,
+              "width": 2.973395931142406,
+              "height": 2.0934349264988725,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r04_c01.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 39.59311424100157,
+              "y": 71.1105980143154,
+              "width": 2.660406885758995,
+              "height": 2.232997254932144,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 31.37715179968701,
+              "y": 71.1105980143154,
+              "width": 2.503912363067297,
+              "height": 2.232997254932144,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 24.021909233176846,
+              "y": 71.1105980143154,
+              "width": 2.3474178403755808,
+              "height": 2.232997254932144,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 16.04068857589985,
+              "y": 70.97103568588213,
+              "width": 2.5821596244131406,
+              "height": 2.232997254932144,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 8.05946791862285,
+              "y": 71.1105980143154,
+              "width": 2.347417840375586,
+              "height": 2.232997254932144,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 0.1564945226917058,
+              "y": 71.25016034274864,
+              "width": 2.4256651017214397,
+              "height": 2.232997254932144,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_6",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 11.267605633802818,
+              "y": 30.637522768670305,
+              "width": 1.9561815336463209,
+              "height": 2.372559583365401,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_7",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 15.258215962441312,
+              "y": 31.056209753970077,
+              "width": 2.973395931142413,
+              "height": 2.651684240231919,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_8",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 62.832550860719884,
+              "y": 46.82675286692833,
+              "width": 2.1126760563380245,
+              "height": 4.7451191667308095,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_9",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 62.910798122065735,
+              "y": 41.38382205803124,
+              "width": 2.660406885759002,
+              "height": 4.186869852997759,
+              "rotation": 0,
+              "rectanglelabels": [
+                "HL HANDLAMPA"
+              ]
+            }
+          },
+          {
+            "id": "result_10",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 91.94053208137714,
+              "y": 45.98937889632877,
+              "width": 1.564945226917061,
+              "height": 4.465994509864281,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_11",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 40.92331768388105,
+              "y": 88.4163267400395,
+              "width": 2.2691705790297405,
+              "height": 2.232997254932144,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_12",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 36.93270735524257,
+              "y": 88.27676441160625,
+              "width": 2.582159624413137,
+              "height": 2.9308088970984443,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_13",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 7.433489827856025,
+              "y": 15.146104312578556,
+              "width": 2.6604068857589986,
+              "height": 3.3494958823982146,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r04_c02.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 45.931142410015646,
+              "y": 51.39562328433259,
+              "width": 2.738654147104853,
+              "height": 5.861617794196867,
+              "rotation": 0,
+              "rectanglelabels": [
+                "HT HÅRTORK"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 40.845070422535215,
+              "y": 88.93788963287925,
+              "width": 2.660406885758995,
+              "height": 4.88468149516406,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 88.65414710485133,
+              "y": 87.4027040201134,
+              "width": 3.5993740219092274,
+              "height": 6.001180122630117,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 93.0359937402191,
+              "y": 50.83737397059954,
+              "width": 2.738654147104853,
+              "height": 6.140742451063396,
+              "rotation": 0,
+              "rectanglelabels": [
+                "HT HÅRTORK"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r04_c03.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 44.757433489827854,
+              "y": 51.11649862746606,
+              "width": 3.286384976525831,
+              "height": 6.140742451063396,
+              "rotation": 0,
+              "rectanglelabels": [
+                "HT HÅRTORK"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 48.74804381846635,
+              "y": 88.24007799071295,
+              "width": 3.912363067292653,
+              "height": 4.186869852997759,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 92.64475743348983,
+              "y": 50.69781164216629,
+              "width": 3.5211267605633623,
+              "height": 6.41986710792991,
+              "rotation": 0,
+              "rectanglelabels": [
+                "HT HÅRTORK"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 97.339593114241,
+              "y": 87.4027040201134,
+              "width": 1.564945226917061,
+              "height": 5.4429308088970885,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r04_c04.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 92.80125195618153,
+              "y": 28.36783909284486,
+              "width": 2.3474178403755843,
+              "height": 6.140742451063389,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 16.353677621283254,
+              "y": 73.02778419148773,
+              "width": 1.5649452269170572,
+              "height": 4.186869852997759,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 16.275430359937403,
+              "y": 78.61027732881809,
+              "width": 6.259780907668233,
+              "height": 3.7681828676979876,
+              "rotation": 0,
+              "rectanglelabels": [
+                "3N/16A CEE-UTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 16.353677621283254,
+              "y": 34.50858154390825,
+              "width": 3.1298904538341143,
+              "height": 4.884681495164067,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 75.35211267605634,
+              "y": 47.487878088201334,
+              "width": 2.5039123630673004,
+              "height": 7.815490392262489,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 70.03129890453835,
+              "y": 24.878780882013384,
+              "width": 3.8341158059467944,
+              "height": 8.513302034428794,
+              "rotation": 0,
+              "rectanglelabels": [
+                "DA DÖRRAUTOMATIK"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r04_c05.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 25.665101721439743,
+              "y": 75.40034377485313,
+              "width": 2.738654147104853,
+              "height": 10.048487647194634,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S SMARTLOCK"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 5.39906103286385,
+              "y": 65.91010544139151,
+              "width": 3.75586854460094,
+              "height": 5.58249313733036,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 6.103286384976525,
+              "y": 48.04612740193438,
+              "width": 2.8951486697965567,
+              "height": 6.41986710792991,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 5.790297339593113,
+              "y": 25.157905538879906,
+              "width": 3.755868544600939,
+              "height": 8.094615049129015,
+              "rotation": 0,
+              "rectanglelabels": [
+                "DA DÖRRAUTOMATIK"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 0.3129890453834116,
+              "y": 25.57659252417968,
+              "width": 4.225352112676056,
+              "height": 5.163806152030581,
+              "rotation": 0,
+              "rectanglelabels": [
+                "RV RIDÅVÄRMARE"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r05_c00.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 95.69640062597809,
+              "y": 44.696631519536155,
+              "width": 1.48669796557121,
+              "height": 5.163806152030581,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r05_c01.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 62.98904538341158,
+              "y": 60.88586161779419,
+              "width": 1.6431924882629119,
+              "height": 4.745119166730802,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 62.050078247261354,
+              "y": 7.852176813155796,
+              "width": 3.0516431924882568,
+              "height": 5.303368480463843,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 70.18779342723003,
+              "y": 7.991739141589055,
+              "width": 2.816901408450704,
+              "height": 4.04730752456451,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 91.86228482003129,
+              "y": 80.42458759845044,
+              "width": 1.5649452269170754,
+              "height": 5.861617794196874,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 58.76369327073551,
+              "y": 83.6345211524154,
+              "width": 4.381846635367772,
+              "height": 5.442930808897103,
+              "rotation": 0,
+              "rectanglelabels": [
+                "H HÖGTALARE"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 2.97339593114241,
+              "y": 42.32407193617075,
+              "width": 2.895148669796557,
+              "height": 3.0703712255317015,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r05_c02.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 9.546165884194053,
+              "y": 29.484337720310933,
+              "width": 2.9733959311424094,
+              "height": 4.326432181431031,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 0,
+              "y": 80.42458759845044,
+              "width": 2.4256651017214397,
+              "height": 4.465994509864288,
+              "rotation": 0,
+              "rectanglelabels": [
+                "H HÖGTALARE"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 97.18309859154928,
+              "y": 80.00590061315067,
+              "width": 2.738654147104853,
+              "height": 7.257241078529461,
+              "rotation": 0,
+              "rectanglelabels": [
+                "H HÖGTALARE"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 87.32394366197184,
+              "y": 41.90538495087098,
+              "width": 2.582159624413137,
+              "height": 6.140742451063389,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 52.738654147104846,
+              "y": 25.716154852612938,
+              "width": 3.208137715179973,
+              "height": 5.582493137330356,
+              "rotation": 0,
+              "rectanglelabels": [
+                "BL SENSORBLANDARE"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r05_c03.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 38.57589984350548,
+              "y": 23.901844582980576,
+              "width": 3.051643192488264,
+              "height": 7.117678750096207,
+              "rotation": 0,
+              "rectanglelabels": [
+                "BL SENSORBLANDARE"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 0.2347417840375586,
+              "y": 25.57659252417968,
+              "width": 2.2691705790297343,
+              "height": 5.582493137330353,
+              "rotation": 0,
+              "rectanglelabels": [
+                "BL SENSORBLANDARE"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 84.89827856025039,
+              "y": 25.01834321044665,
+              "width": 3.2863849765258237,
+              "height": 6.140742451063385,
+              "rotation": 0,
+              "rectanglelabels": [
+                "BL SENSORBLANDARE"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 6.494522691705789,
+              "y": 79.86633828471741,
+              "width": 2.973395931142411,
+              "height": 5.722055465763617,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 55.633802816901415,
+              "y": 81.82021088278304,
+              "width": 2.816901408450697,
+              "height": 5.4429308088970885,
+              "rotation": 0,
+              "rectanglelabels": [
+                "BL SENSORBLANDARE"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 69.01408450704226,
+              "y": 81.68064855434977,
+              "width": 2.660406885758988,
+              "height": 3.2099335539649587,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_6",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 87.16744913928012,
+              "y": 81.68064855434977,
+              "width": 1.9561815336463297,
+              "height": 4.1868698529977735,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_7",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 76.05633802816901,
+              "y": 61.862797916827006,
+              "width": 3.2863849765258237,
+              "height": 7.955052720695761,
+              "rotation": 0,
+              "rectanglelabels": [
+                "DA DÖRRAUTOMATIK"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r05_c04.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 16.90140845070422,
+              "y": 21.110598014315393,
+              "width": 3.3646322378716778,
+              "height": 4.605556838297542,
+              "rotation": 0,
+              "rectanglelabels": [
+                "SU SERVICEUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 16.431924882629108,
+              "y": 29.20521306344441,
+              "width": 4.3035993740219105,
+              "height": 5.163806152030581,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 16.431924882629108,
+              "y": 92.70607250057724,
+              "width": 1.8779342723004717,
+              "height": 3.7681828676979876,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 0.5477308294209705,
+              "y": 79.72677595628416,
+              "width": 2.503912363067293,
+              "height": 5.582493137330346,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r05_c05.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 6.103286384976527,
+              "y": 60.32761230406116,
+              "width": 3.1298904538341166,
+              "height": 5.722055465763617,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r06_c00.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 95.53990610328638,
+              "y": 91.0313245593781,
+              "width": 1.7214397496087628,
+              "height": 4.605556838297545,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 95.85357331707257,
+              "y": 0,
+              "width": 1.4860197971684244,
+              "height": 4.64224325919084,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r06_c01.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 2.269848747432512,
+              "y": 0,
+              "width": 3.1292122854313384,
+              "height": 4.64224325919084,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 4.381846635367763,
+              "y": 95.07863208394262,
+              "width": 3.286384976525821,
+              "height": 3.3494958823982306,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 61.97183098591549,
+              "y": 94.79950742707611,
+              "width": 2.97339593114242,
+              "height": 3.209933553964973,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 91.94053208137714,
+              "y": 72.46953487775468,
+              "width": 3.051643192488271,
+              "height": 4.326432181431031,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 84.27230046948357,
+              "y": 95.63688139767565,
+              "width": 2.426343270124221,
+              "height": 4.3631186023243345,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 71.20500782472612,
+              "y": 90.0543882603453,
+              "width": 4.851330203442885,
+              "height": 5.8616177941968886,
+              "rotation": 0,
+              "rectanglelabels": [
+                "DA DÖRRAUTOMATIK"
+              ]
+            }
+          },
+          {
+            "id": "result_6",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 59.076682316118934,
+              "y": 74.84209446112008,
+              "width": 4.381846635367758,
+              "height": 5.163806152030588,
+              "rotation": 0,
+              "rectanglelabels": [
+                "H HÖGTALARE"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r06_c02.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 57.51173708920189,
+              "y": 96.05556838297544,
+              "width": 3.3646322378716675,
+              "height": 3.7681828676979876,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r06_c03.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 22.613458528951487,
+              "y": 0.4553734061930728,
+              "width": 1.4084507042253556,
+              "height": 6.559429436363169,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 22.613458528951483,
+              "y": 49.99999999999999,
+              "width": 1.0954616588419377,
+              "height": 6.280304779496645,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 15.258215962441312,
+              "y": 88.93788963287925,
+              "width": 2.3474178403755914,
+              "height": 6.140742451063375,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 65.72769953051643,
+              "y": 8.131301470022315,
+              "width": 3.2863849765258237,
+              "height": 4.884681495164063,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 78.01251956181534,
+              "y": 24.180969239847087,
+              "width": 3.7558685446009292,
+              "height": 4.18686985299777,
+              "rotation": 0,
+              "rectanglelabels": [
+                "SU SERVICEUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 49.06103286384976,
+              "y": 96.75338002514174,
+              "width": 2.2691705790297334,
+              "height": 2.9308088970984443,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_6",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 51.4866979655712,
+              "y": 96.75338002514174,
+              "width": 2.582159624413137,
+              "height": 2.9308088970984443,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_7",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 66.66666666666666,
+              "y": 97.03250468200825,
+              "width": 2.5039123630673004,
+              "height": 2.5121219117986726,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_8",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 69.09233176838812,
+              "y": 96.75338002514174,
+              "width": 2.738654147104839,
+              "height": 3.209933553964973,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_9",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 88.18466353677621,
+              "y": 97.45119166730805,
+              "width": 2.4256651017214352,
+              "height": 2.232997254932144,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_10",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 90.61032863849763,
+              "y": 96.892942353575,
+              "width": 2.34809600877837,
+              "height": 2.9947742544463125,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_11",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 93.0359937402191,
+              "y": 96.89294235357501,
+              "width": 2.4263432701242067,
+              "height": 3.107057646424991,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_12",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 95.5399061032864,
+              "y": 96.75338002514174,
+              "width": 2.582159624413137,
+              "height": 2.5121219117986726,
+              "rotation": 0,
+              "rectanglelabels": [
+                "2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_13",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 49.92175273865415,
+              "y": 25.297467867313163,
+              "width": 2.4256651017214352,
+              "height": 7.675928063829236,
+              "rotation": 0,
+              "rectanglelabels": [
+                "DM DISKMASKIN"
+              ]
+            }
+          },
+          {
+            "id": "result_14",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 52.503912363067286,
+              "y": 25.716154852612938,
+              "width": 2.0344287949921736,
+              "height": 7.117678750096204,
+              "rotation": 0,
+              "rectanglelabels": [
+                "B BÄNKUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_15",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 54.694835680751176,
+              "y": 25.716154852612938,
+              "width": 1.8779342723004717,
+              "height": 6.978116421662954,
+              "rotation": 0,
+              "rectanglelabels": [
+                "T TIMERUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_16",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 57.04225352112675,
+              "y": 25.995279509479463,
+              "width": 2.0344287949921736,
+              "height": 7.117678750096207,
+              "rotation": 0,
+              "rectanglelabels": [
+                "M MIKRO"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r06_c04.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 16.51017214397496,
+              "y": 25.855717181046202,
+              "width": 3.5993740219092345,
+              "height": 6.001180122630132,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 16.51017214397496,
+              "y": 59.908925318761376,
+              "width": 3.2863849765258237,
+              "height": 3.907745196131259,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 16.353677621283254,
+              "y": 92.56651017214399,
+              "width": 3.9123630672926484,
+              "height": 5.861617794196874,
+              "rotation": 0,
+              "rectanglelabels": [
+                "VU 2-VÄGSUTTAG"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 36.46322378716744,
+              "y": 92.70607250057724,
+              "width": 3.2081377151799657,
+              "height": 7.1176787500961884,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r06_c05.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 5.946791862284819,
+              "y": 68.00354036789041,
+              "width": 3.4428794992175287,
+              "height": 5.024243823597317,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S STÄD"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r07_c00.png"
+    },
+    "predictions": []
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r07_c01.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 45.77464788732394,
+              "y": 30.18214936247722,
+              "width": 4.773082942097027,
+              "height": 4.047307524564513,
+              "rotation": 0,
+              "rectanglelabels": [
+                "P SMARTLOCK"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r07_c02.png"
+    },
+    "predictions": []
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r07_c03.png"
+    },
+    "predictions": []
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r07_c04.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 38.88888888888889,
+              "y": 28.507401421278118,
+              "width": 5.32081377151799,
+              "height": 5.722055465763617,
+              "rotation": 0,
+              "rectanglelabels": [
+                "P SMARTLOCK"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "image": "/data/local-files/?d=/Users/solders/Documents/development/lab/probable-umbrella/tiles/tile_r07_c05.png"
+    },
+    "predictions": [
+      {
+        "model_version": "yolo_import",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "label",
+            "to_name": "image",
+            "original_width": 627,
+            "original_height": 393,
+            "value": {
+              "x": 13.849765258215962,
+              "y": 29.06565073501116,
+              "width": 4.538341158059469,
+              "height": 4.32643218143102,
+              "rotation": 0,
+              "rectanglelabels": [
+                "S SMARTLOCK"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+]
