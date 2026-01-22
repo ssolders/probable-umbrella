@@ -1,0 +1,28 @@
+<View>
+  <Image name="image" value="$image"/>
+  <RectangleLabels name="label" toName="image">
+        <Label value="uttag_2_b" background="#c78c1f"/>
+    <Label value="uttag_1_hl" background="#4611e2"/>
+    <Label value="uttag_1_dm" background="#33a7eb"/>
+    <Label value="uttag_cee_3n16a" background="#67cb61"/>
+    <Label value="uttag_1_vag" background="#f0db68"/>
+    <Label value="brytare_da" background="#99daaa"/>
+    <Label value="uttag_1_t" background="#14c7f3"/>
+    <Label value="uttag_1_oz" background="#986ba2"/>
+    <Label value="uttag_1_s" background="#b11fb1"/>
+    <Label value="uttag_1_f" background="#ec812e"/>
+    <Label value="brytare_3pol" background="#870264"/>
+    <Label value="uttag_2_vag" background="#d8158a"/>
+    <Label value="uttag_1_k" background="#5802d3"/>
+    <Label value="uttag_2_su" background="#4f9072"/>
+    <Label value="uttag_1_h" background="#ba8885"/>
+    <Label value="uttag_1_m" background="#a55f32"/>
+    <Label value="uttag_px" background="#bbc3cc"/>
+    <Label value="uttag_4_vag" background="#6fee6b"/>
+    <Label value="2VU_uttag_vag" background="#db2d42"/>
+    <Label value="uttag_1_ht" background="#035de7"/>
+    <Label value="brytare_2pol" background="#39f3f8"/>
+    <Label value="uttag_2_bl" background="#7bbff4"/>
+    <Label value="uttag_1_km" background="#f6be28"/>
+  </RectangleLabels>
+</View>
