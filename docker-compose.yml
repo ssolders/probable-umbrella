@@ -5,12 +5,13 @@ services:
       dockerfile: Dockerfile
     container_name: probable-umbrella-detection
     environment:
-      MODEL_NAME: yolov8n.pt
+      MODEL_NAME: best.pt
+      MODELS_DIR: /app/models
       CONFIDENCE_THRESHOLD: "0.25"
     ports:
       - "5001:5001"
     volumes:
-      - ./apps/python-service/models:/app/models
+      - ./runs/detect/blueprint-symbols-v23/weights:/app/models
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:5001/api/health"]
       interval: 30s

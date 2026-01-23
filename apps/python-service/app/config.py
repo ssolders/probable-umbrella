@@ -2,9 +2,9 @@ from pydantic_settings import BaseSettings
 
 
 class Settings(BaseSettings):
-    model_name: str = "yolov8n.pt"
+    model_name: str = "best.pt"
     confidence_threshold: float = 0.25
-    models_dir: str = "models"
+    models_dir: str = "../../runs/detect/blueprint-symbols-v23/weights"
 
     class Config:
         env_file = ".env"
