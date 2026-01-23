@@ -1,0 +1,7 @@
+source_image: /Users/solders/Documents/development/lab/probable-umbrella/apps/python-service/training/reference/floorplans/floorplan_1.png
+source_size: 3266x2444
+grid: 5x5
+tile_size: 733x568
+overlap: 100
+stride: 633x468
+total_tiles: 25

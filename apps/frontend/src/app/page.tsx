@@ -199,21 +199,7 @@ export default function Home() {
               </div>
 
               {state.data.detections.length > 0 ? (
-                <div className="space-y-2">
-                  {state.data.detections.map((detection, index) => (
-                    <div
-                      key={index}
-                      className="flex items-center justify-between p-2 bg-zinc-50 dark:bg-zinc-800 rounded"
-                    >
-                      <span className="font-medium text-black dark:text-white">
-                        {detection.label}
-                      </span>
-                      <span className="text-zinc-500">
-                        {(detection.confidence * 100).toFixed(1)}% confidence
-                      </span>
-                    </div>
-                  ))}
-                </div>
+                <DetectionSummary detections={state.data.detections} />
               ) : (
                 <p className="text-zinc-500 dark:text-zinc-500">
                   No components detected. Try uploading a clearer image or a
@@ -231,6 +217,54 @@ export default function Home() {
           </div>
         )}
       </main>
+    </div>
+  );
+}
+
+function getLabelColor(label: string): string {
+  let hash = 0;
+  for (let i = 0; i < label.length; i++) {
+    hash = label.charCodeAt(i) + ((hash << 5) - hash);
+  }
+  const hue = Math.abs(hash) % 360;
+  return `hsl(${hue}, 70%, 50%)`;
+}
+
+function DetectionSummary({ detections }: { detections: Detection[] }) {
+  const sorted = [...detections].sort((a, b) => b.confidence - a.confidence);
+
+  console.log("Detections", detections);
+
+  return (
+    <div className="space-y-2 max-h-96 overflow-y-auto">
+      {sorted.map((detection, index) => {
+        const color = getLabelColor(detection.label);
+        const { x, y, width, height } = detection.bounding_box;
+        return (
+          <div
+            key={index}
+            className="flex items-center gap-3 p-3 bg-zinc-50 dark:bg-zinc-800 rounded"
+          >
+            <div
+              className="w-4 h-4 rounded flex-shrink-0"
+              style={{ backgroundColor: color }}
+            />
+            <div className="flex-1 min-w-0">
+              <div className="flex items-center justify-between">
+                <span className="font-medium text-black dark:text-white">
+                  {detection.label}
+                </span>
+                <span className="text-zinc-500 tabular-nums ml-2">
+                  {(detection.confidence * 100).toFixed(1)}%
+                </span>
+              </div>
+              <div className="text-xs text-zinc-500 dark:text-zinc-400 mt-1 font-mono">
+                class_id: {detection.class_id} | pos: ({(x * 100).toFixed(1)}%, {(y * 100).toFixed(1)}%) | size: {(width * 100).toFixed(1)}% x {(height * 100).toFixed(1)}%
+              </div>
+            </div>
+          </div>
+        );
+      })}
     </div>
   );
 }
@@ -259,8 +293,7 @@ function DetectionOverlay({
         const pixelWidth = width * imageWidth;
         const pixelHeight = height * imageHeight;
 
-        const hue = (index * 137) % 360;
-        const color = `hsl(${hue}, 70%, 50%)`;
+        const color = getLabelColor(detection.label);
 
         return (
           <g key={index}>

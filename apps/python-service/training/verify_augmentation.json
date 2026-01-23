@@ -1,0 +1,2906 @@
+[
+  {
+    "image": "/data/local-files/?d=augmented/images/floorplan_1_r00_c01_aug04.png",
+    "predictions": [
+      {
+        "model_version": "augmented_verification",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 19.358999999999998,
+              "y": 49.0478,
+              "width": 4.6988,
+              "height": 4.009399999999999,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 25.074849999999998,
+              "y": 48.1919,
+              "width": 7.7623,
+              "height": 6.5687999999999995,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 63.214800000000004,
+              "y": 43.6449,
+              "width": 2.5062,
+              "height": 3.4042000000000003,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 51.67524999999999,
+              "y": 76.68195,
+              "width": 1.4513,
+              "height": 2.5527,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 73.36505,
+              "y": 42.0734,
+              "width": 18.9713,
+              "height": 6.296,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 39.9389,
+              "y": 47.5716,
+              "width": 2.5062,
+              "height": 3.4042000000000003,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_6",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 31.401399999999995,
+              "y": 27.660899999999998,
+              "width": 2.5062,
+              "height": 3.4042000000000003,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_7",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 80.11290000000001,
+              "y": 35.1775,
+              "width": 2.5062,
+              "height": 3.4042000000000003,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_8",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 69.36534999999999,
+              "y": 16.96295,
+              "width": 1.8941,
+              "height": 1.6795,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_9",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 76.99374999999999,
+              "y": 71.73094999999999,
+              "width": 2.8899,
+              "height": 3.8143000000000002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "switch"
+              ]
+            }
+          },
+          {
+            "id": "result_10",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 69.15095,
+              "y": 72.48835,
+              "width": 2.8899,
+              "height": 3.8143000000000002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "switch"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image": "/data/local-files/?d=augmented/images/floorplan_1_r00_c02_aug09.png",
+    "predictions": [
+      {
+        "model_version": "augmented_verification",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 20.302599999999998,
+              "y": 22.717399999999998,
+              "width": 1.316,
+              "height": 2.1868,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 33.62215,
+              "y": 51.30355,
+              "width": 1.9480999999999997,
+              "height": 3.1656999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 55.26734999999999,
+              "y": 51.30355,
+              "width": 1.9480999999999997,
+              "height": 3.1656999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 75.90245,
+              "y": 51.210449999999994,
+              "width": 1.9480999999999997,
+              "height": 3.1656999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 94.37304999999999,
+              "y": 51.30355,
+              "width": 1.9480999999999997,
+              "height": 3.1656999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 62.843199999999996,
+              "y": 33.7989,
+              "width": 2.6696,
+              "height": 2.7002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_6",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 70.77980000000001,
+              "y": 33.612700000000004,
+              "width": 2.5974,
+              "height": 2.7002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_7",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 49.78394999999999,
+              "y": 79.70230000000001,
+              "width": 2.1645000000000003,
+              "height": 2.8864,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_8",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 27.4172,
+              "y": 33.7058,
+              "width": 2.3810000000000002,
+              "height": 2.7002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_9",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 78.35565,
+              "y": 79.6092,
+              "width": 2.1645000000000003,
+              "height": 2.8864,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_10",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 14.71875,
+              "y": 79.70230000000001,
+              "width": 2.1645000000000003,
+              "height": 2.8864,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_11",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 19.1921,
+              "y": 36.31285,
+              "width": 2.3810000000000002,
+              "height": 2.4209,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_12",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 63.49255,
+              "y": 48.51025,
+              "width": 2.7417000000000002,
+              "height": 2.7933,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_13",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 83.40615,
+              "y": 48.51025,
+              "width": 2.7417000000000002,
+              "height": 2.7933,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_14",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 41.34235,
+              "y": 48.60335,
+              "width": 2.7417000000000002,
+              "height": 2.7933,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_15",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 24.09835,
+              "y": 59.14935,
+              "width": 2.5661,
+              "height": 3.4047,
+              "rotation": 0,
+              "rectanglelabels": [
+                "switch"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image": "/data/local-files/?d=augmented/images/floorplan_1_r01_c02_aug07.png",
+    "predictions": [
+      {
+        "model_version": "augmented_verification",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 54.769749999999995,
+              "y": 18.705,
+              "width": 2.0939,
+              "height": 2.4808,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 9.71475,
+              "y": 21.194950000000002,
+              "width": 3.3383000000000003,
+              "height": 2.5561,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 90.73445,
+              "y": 16.45355,
+              "width": 3.3383000000000003,
+              "height": 2.5561,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 52.680949999999996,
+              "y": 37.2008,
+              "width": 2.0993,
+              "height": 3.0714,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 88.09435,
+              "y": 35.2994,
+              "width": 2.0993,
+              "height": 3.0714,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 14.23035,
+              "y": 39.6079,
+              "width": 2.0993,
+              "height": 3.0714,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_6",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 3.2506999999999993,
+              "y": 74.9205,
+              "width": 3.3882000000000003,
+              "height": 2.6888,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_7",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 30.320400000000003,
+              "y": 73.363,
+              "width": 3.3882000000000003,
+              "height": 2.6888,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_8",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 37.9057,
+              "y": 72.7431,
+              "width": 3.3882000000000003,
+              "height": 2.6888,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_9",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 64.8481,
+              "y": 71.1129,
+              "width": 3.3882000000000003,
+              "height": 2.6888,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_10",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 72.5044,
+              "y": 70.7301,
+              "width": 3.3882000000000003,
+              "height": 2.6888,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image": "/data/local-files/?d=augmented/images/floorplan_1_r02_c00_aug08.png",
+    "predictions": [
+      {
+        "model_version": "augmented_verification",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 18.11935,
+              "y": 58.462599999999995,
+              "width": 2.2620999999999998,
+              "height": 1.7172,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 29.89235,
+              "y": 88.12505,
+              "width": 2.2620999999999998,
+              "height": 1.3153,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 35.37395,
+              "y": 88.20545,
+              "width": 2.2620999999999998,
+              "height": 1.3153,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 23.91235,
+              "y": 88.12505,
+              "width": 2.0753,
+              "height": 1.3153,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 24.254349999999995,
+              "y": 65.27335,
+              "width": 2.2425,
+              "height": 1.5273,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 15.658150000000001,
+              "y": 66.63995,
+              "width": 6.7897,
+              "height": 3.7781000000000002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_6",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 11.360050000000001,
+              "y": 66.9615,
+              "width": 3.9243,
+              "height": 3.2958000000000003,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image": "/data/local-files/?d=augmented/images/floorplan_1_r02_c02_aug03.png",
+    "predictions": [
+      {
+        "model_version": "augmented_verification",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 97.0834,
+              "y": 38.33655,
+              "width": 2.9166000000000003,
+              "height": 2.6893000000000002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 67.79545,
+              "y": 41.00435,
+              "width": 3.6618999999999997,
+              "height": 2.6893000000000002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 59.27985,
+              "y": 41.703849999999996,
+              "width": 3.6618999999999997,
+              "height": 2.6893000000000002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 30.742850000000004,
+              "y": 44.379250000000006,
+              "width": 3.6618999999999997,
+              "height": 2.6893000000000002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 41.3373,
+              "y": 94.5726,
+              "width": 2.176,
+              "height": 2.279,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 89.35595,
+              "y": 90.1058,
+              "width": 3.1976999999999998,
+              "height": 2.3720000000000003,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_6",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 5.597100000000001,
+              "y": 79.32289999999999,
+              "width": 2.2422,
+              "height": 2.9968000000000004,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_7",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 86.1697,
+              "y": 71.8316,
+              "width": 2.2422,
+              "height": 2.9968000000000004,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_8",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 43.7362,
+              "y": 75.6968,
+              "width": 2.2422,
+              "height": 2.9968000000000004,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_9",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 21.41155,
+              "y": 45.22925,
+              "width": 3.6618999999999997,
+              "height": 2.6893000000000002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image": "/data/local-files/?d=augmented/images/floorplan_1_r02_c02_aug07.png",
+    "predictions": [
+      {
+        "model_version": "augmented_verification",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 5.9528,
+              "y": 56.6202,
+              "width": 3.5742000000000003,
+              "height": 2.9874,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 32.99209999999999,
+              "y": 51.001000000000005,
+              "width": 3.5742000000000003,
+              "height": 2.9874,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 40.844899999999996,
+              "y": 49.2946,
+              "width": 3.5742000000000003,
+              "height": 2.9874,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 67.1999,
+              "y": 43.892,
+              "width": 3.5742000000000003,
+              "height": 2.9874,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 64.79490000000001,
+              "y": 94.58670000000001,
+              "width": 2.1763999999999997,
+              "height": 2.4356,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 95.56625,
+              "y": 70.08135,
+              "width": 2.2925,
+              "height": 3.1387,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_6",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 21.16205,
+              "y": 85.39505,
+              "width": 2.2925,
+              "height": 3.1387,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_7",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 60.337399999999995,
+              "y": 77.25365,
+              "width": 2.2925999999999997,
+              "height": 3.1387,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_8",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 75.8147,
+              "y": 42.1017,
+              "width": 3.5742000000000003,
+              "height": 2.9874,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image": "/data/local-files/?d=augmented/images/floorplan_1_r02_c04_aug01.png",
+    "predictions": [
+      {
+        "model_version": "augmented_verification",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 74.1061,
+              "y": 40.0946,
+              "width": 1.9956,
+              "height": 3.0744000000000002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 64.4725,
+              "y": 20.12165,
+              "width": 2.2196000000000002,
+              "height": 2.4221,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 92.84745,
+              "y": 92.0983,
+              "width": 1.6211,
+              "height": 3.0276,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 61.02535,
+              "y": 89.43795,
+              "width": 1.6972999999999998,
+              "height": 1.6753,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 61.12115,
+              "y": 95.24785,
+              "width": 1.6972999999999998,
+              "height": 1.6753,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 90.0974,
+              "y": 42.9209,
+              "width": 2.7084,
+              "height": 3.9926000000000004,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_6",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 63.4509,
+              "y": 39.51815,
+              "width": 2.836,
+              "height": 4.0841,
+              "rotation": 0,
+              "rectanglelabels": [
+                "switch"
+              ]
+            }
+          },
+          {
+            "id": "result_7",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 64.43534999999999,
+              "y": 28.439650000000004,
+              "width": 2.0115000000000003,
+              "height": 3.9544999999999995,
+              "rotation": 0,
+              "rectanglelabels": [
+                "switch"
+              ]
+            }
+          },
+          {
+            "id": "result_8",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 87.3348,
+              "y": 31.299000000000003,
+              "width": 1.8896,
+              "height": 4.0148,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_9",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 87.19120000000001,
+              "y": 89.94895,
+              "width": 2.2168,
+              "height": 4.4334999999999996,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_10",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 67.0719,
+              "y": 41.122550000000004,
+              "width": 2.9078,
+              "height": 3.0082999999999998,
+              "rotation": 0,
+              "rectanglelabels": [
+                "switch"
+              ]
+            }
+          },
+          {
+            "id": "result_11",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 93.56800000000001,
+              "y": 74.64025,
+              "width": 1.6198000000000001,
+              "height": 3.9725,
+              "rotation": 0,
+              "rectanglelabels": [
+                "switch"
+              ]
+            }
+          },
+          {
+            "id": "result_12",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 89.49725,
+              "y": 74.21305,
+              "width": 2.2555,
+              "height": 3.8337000000000003,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_13",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 87.36980000000001,
+              "y": 73.79625,
+              "width": 1.9547999999999999,
+              "height": 4.0985000000000005,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_14",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 79.62585,
+              "y": 72.75425,
+              "width": 1.9633,
+              "height": 4.326300000000001,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_15",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 67.03445,
+              "y": 71.18045000000001,
+              "width": 1.8866999999999998,
+              "height": 3.9389,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_16",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 70.5348,
+              "y": 71.76855,
+              "width": 2.2498,
+              "height": 3.6818999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_17",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 50.30509999999999,
+              "y": 11.801800000000002,
+              "width": 2.1562,
+              "height": 4.5016,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_18",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 75.9672,
+              "y": 72.51910000000001,
+              "width": 1.807,
+              "height": 3.9958,
+              "rotation": 0,
+              "rectanglelabels": [
+                "distribution_board"
+              ]
+            }
+          },
+          {
+            "id": "result_19",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 91.89045,
+              "y": 74.36104999999999,
+              "width": 1.6153,
+              "height": 4.1317,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_20",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 74.16474999999998,
+              "y": 72.22425,
+              "width": 1.6153,
+              "height": 4.1317,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image": "/data/local-files/?d=augmented/images/floorplan_1_r03_c00_aug02.png",
+    "predictions": [
+      {
+        "model_version": "augmented_verification",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 20.6974,
+              "y": 80.1538,
+              "width": 2.5606,
+              "height": 2.8634,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 21.5473,
+              "y": 10.9152,
+              "width": 2.688,
+              "height": 2.1082,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 27.3932,
+              "y": 10.0455,
+              "width": 2.688,
+              "height": 2.1082,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image": "/data/local-files/?d=augmented/images/floorplan_1_r03_c02_aug01.png",
+    "predictions": [
+      {
+        "model_version": "augmented_verification",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 10.9141,
+              "y": 84.2519,
+              "width": 2.4604,
+              "height": 2.5592,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 89.51875,
+              "y": 79.10669999999999,
+              "width": 2.8875,
+              "height": 2.5908,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 57.60909999999999,
+              "y": 27.06655,
+              "width": 1.815,
+              "height": 3.4665,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 46.1942,
+              "y": 82.1668,
+              "width": 2.4604,
+              "height": 2.5592,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 44.107400000000005,
+              "y": 50.11835,
+              "width": 1.815,
+              "height": 3.4665,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 50.8727,
+              "y": 26.645049999999998,
+              "width": 1.9428,
+              "height": 4.3111,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_6",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 68.7125,
+              "y": 14.5055,
+              "width": 1.313,
+              "height": 2.82,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_7",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 80.7245,
+              "y": 0,
+              "width": 1.7592,
+              "height": 2.0756,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_8",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 88.28275,
+              "y": 0,
+              "width": 1.8231000000000002,
+              "height": 1.3422999999999998,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_9",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 53.5708,
+              "y": 59.02929999999999,
+              "width": 2.0904,
+              "height": 3.3314000000000004,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_10",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 81.75915,
+              "y": 56.95,
+              "width": 2.0551,
+              "height": 4.2838,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_11",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 19.2786,
+              "y": 61.477199999999996,
+              "width": 2.0904,
+              "height": 3.3314000000000004,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image": "/data/local-files/?d=augmented/images/floorplan_1_r03_c03_aug09.png",
+    "predictions": [
+      {
+        "model_version": "augmented_verification",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 67.19080000000001,
+              "y": 41.35115,
+              "width": 2.175,
+              "height": 3.1139,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 93.36245000000001,
+              "y": 24.546250000000004,
+              "width": 2.9629,
+              "height": 2.6543,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 76.8075,
+              "y": 86.35695,
+              "width": 2.1702,
+              "height": 2.1661,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 59.763850000000005,
+              "y": 20.29505,
+              "width": 2.9629,
+              "height": 2.6543,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 57.14615,
+              "y": 49.10674999999999,
+              "width": 1.9649,
+              "height": 3.0711,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 57.14615,
+              "y": 49.10674999999999,
+              "width": 1.9649,
+              "height": 3.0711,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_6",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 54.163149999999995,
+              "y": 68.25965000000001,
+              "width": 1.9649,
+              "height": 3.0711,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_7",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 85.05545,
+              "y": 73.4626,
+              "width": 2.0003,
+              "height": 3.0918,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_8",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 85.52945,
+              "y": 96.8162,
+              "width": 1.7771,
+              "height": 3.1837999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_9",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 84.1015,
+              "y": 96.4224,
+              "width": 1.7412,
+              "height": 3.5776000000000003,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_10",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 41.8262,
+              "y": 73.42505,
+              "width": 2.981,
+              "height": 2.3943,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_11",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 87.15644999999999,
+              "y": 96.73465,
+              "width": 1.8931,
+              "height": 3.2653000000000003,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_12",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 48.900299999999994,
+              "y": 10.8309,
+              "width": 1.5024,
+              "height": 2.3904,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_13",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 76.0149,
+              "y": 72.1287,
+              "width": 1.7801999999999998,
+              "height": 1.6498,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_14",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 82.4498,
+              "y": 96.21244999999999,
+              "width": 1.7624,
+              "height": 3.7875,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_15",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 44.35125,
+              "y": 40.40175,
+              "width": 3.2864999999999998,
+              "height": 2.5881000000000003,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_16",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 40.2829,
+              "y": 91.49130000000001,
+              "width": 2.646,
+              "height": 2.5069999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_17",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 45.58965,
+              "y": 13.169500000000001,
+              "width": 4.5747,
+              "height": 2.8286,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_18",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 64.12995000000001,
+              "y": 70.7901,
+              "width": 1.4227,
+              "height": 2.1475999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_19",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 49.3361,
+              "y": 7.2173,
+              "width": 1.2331999999999999,
+              "height": 2.7938,
+              "rotation": 0,
+              "rectanglelabels": [
+                "switch"
+              ]
+            }
+          },
+          {
+            "id": "result_20",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 66.99855,
+              "y": 93.6121,
+              "width": 2.5367,
+              "height": 2.5708,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_21",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 71.38015000000001,
+              "y": 60.97965,
+              "width": 2.6711,
+              "height": 4.553100000000001,
+              "rotation": 0,
+              "rectanglelabels": [
+                "switch"
+              ]
+            }
+          },
+          {
+            "id": "result_22",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 45.13804999999999,
+              "y": 36.2153,
+              "width": 2.5367,
+              "height": 2.5708,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image": "/data/local-files/?d=augmented/images/floorplan_1_r03_c04_aug00.png",
+    "predictions": [
+      {
+        "model_version": "augmented_verification",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 76.57145,
+              "y": 86.7007,
+              "width": 2.3641,
+              "height": 2.8194,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 68.06205,
+              "y": 39.713,
+              "width": 2.3641,
+              "height": 2.8194,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 62.50790000000001,
+              "y": 84.5992,
+              "width": 2.603,
+              "height": 4.912,
+              "rotation": 0,
+              "rectanglelabels": [
+                "distribution_board"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image": "/data/local-files/?d=augmented/images/floorplan_1_r03_c04_aug08.png",
+    "predictions": [
+      {
+        "model_version": "augmented_verification",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 63.380199999999995,
+              "y": 93.92115,
+              "width": 2.0955999999999997,
+              "height": 2.3515,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 64.9559,
+              "y": 44.83755000000001,
+              "width": 2.0955999999999997,
+              "height": 2.3515,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 50.0034,
+              "y": 86.4885,
+              "width": 2.0364,
+              "height": 4.5081999999999995,
+              "rotation": 0,
+              "rectanglelabels": [
+                "distribution_board"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image": "/data/local-files/?d=augmented/images/floorplan_1_r04_c00_aug00.png",
+    "predictions": [
+      {
+        "model_version": "augmented_verification",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 20.23725,
+              "y": 43.7519,
+              "width": 2.2620999999999998,
+              "height": 1.7172,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 27.649800000000003,
+              "y": 41.5814,
+              "width": 1.3278,
+              "height": 2.1191999999999998,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image": "/data/local-files/?d=augmented/images/floorplan_1_r04_c00_aug05.png",
+    "predictions": [
+      {
+        "model_version": "augmented_verification",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 82.71700000000001,
+              "y": 60.5781,
+              "width": 2.846,
+              "height": 2.9034,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 76.34134999999999,
+              "y": 55.252449999999996,
+              "width": 1.9385,
+              "height": 2.8611,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image": "/data/local-files/?d=augmented/images/floorplan_1_r04_c00_aug09.png",
+    "predictions": [
+      {
+        "model_version": "augmented_verification",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 17.1067,
+              "y": 35.39595,
+              "width": 2.62,
+              "height": 2.0221,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 25.2882,
+              "y": 34.4604,
+              "width": 1.6507999999999998,
+              "height": 2.2651999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image": "/data/local-files/?d=augmented/images/floorplan_1_r04_c01_aug03.png",
+    "predictions": [
+      {
+        "model_version": "augmented_verification",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 64.09005,
+              "y": 43.75185,
+              "width": 1.8260999999999998,
+              "height": 1.5565,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 41.614050000000006,
+              "y": 31.399849999999997,
+              "width": 2.1349,
+              "height": 2.2815,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 47.7808,
+              "y": 44.261649999999996,
+              "width": 1.6365999999999998,
+              "height": 2.2815,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 65.11715,
+              "y": 32.95805,
+              "width": 3.0523000000000002,
+              "height": 2.6527,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 56.14325,
+              "y": 41.0625,
+              "width": 3.1267000000000005,
+              "height": 3.2422,
+              "rotation": 0,
+              "rectanglelabels": [
+                "switch"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 74.58535,
+              "y": 62.540000000000006,
+              "width": 3.3637,
+              "height": 2.2508,
+              "rotation": 0,
+              "rectanglelabels": [
+                "distribution_board"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image": "/data/local-files/?d=augmented/images/floorplan_1_r04_c01_aug04.png",
+    "predictions": [
+      {
+        "model_version": "augmented_verification",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 29.7541,
+              "y": 43.263250000000006,
+              "width": 1.8132,
+              "height": 1.5514999999999999,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 51.63235,
+              "y": 33.121199999999995,
+              "width": 2.1283,
+              "height": 2.2422,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 45.8575,
+              "y": 44.71295,
+              "width": 1.6412,
+              "height": 2.2127,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 27.7285,
+              "y": 33.1201,
+              "width": 3.0316,
+              "height": 2.6408,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 36.2683,
+              "y": 41.1628,
+              "width": 3.1151999999999997,
+              "height": 3.1918,
+              "rotation": 0,
+              "rectanglelabels": [
+                "switch"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 17.63785,
+              "y": 59.97395000000001,
+              "width": 3.3286999999999995,
+              "height": 2.2865,
+              "rotation": 0,
+              "rectanglelabels": [
+                "distribution_board"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image": "/data/local-files/?d=augmented/images/floorplan_1_r04_c02_aug03.png",
+    "predictions": [
+      {
+        "model_version": "augmented_verification",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 60.60825,
+              "y": 38.1475,
+              "width": 1.3617000000000001,
+              "height": 2.4823999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 18.54595,
+              "y": 50.98975,
+              "width": 2.2387,
+              "height": 1.9075000000000002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 62.59845000000001,
+              "y": 16.5016,
+              "width": 1.3617000000000001,
+              "height": 2.4823999999999997,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 85.96585,
+              "y": 0,
+              "width": 2.1355,
+              "height": 1.7541000000000002,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 80.8323,
+              "y": 0,
+              "width": 2.1673999999999998,
+              "height": 2.9336,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 82.65205,
+              "y": 0,
+              "width": 2.0791,
+              "height": 2.5148,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_6",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 73.2406,
+              "y": 0.3938500000000001,
+              "width": 2.0402,
+              "height": 4.1427,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_7",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 86.63300000000001,
+              "y": 33.60189999999999,
+              "width": 2.2244,
+              "height": 4.183400000000001,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_8",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 84.60700000000001,
+              "y": 34.0094,
+              "width": 2.398,
+              "height": 4.1450000000000005,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_9",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 84.2447,
+              "y": 5.0000000000050004e-05,
+              "width": 2.0118,
+              "height": 2.2431,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image": "/data/local-files/?d=augmented/images/floorplan_1_r04_c02_aug06.png",
+    "predictions": [
+      {
+        "model_version": "augmented_verification",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 61.6723,
+              "y": 40.170899999999996,
+              "width": 1.1512,
+              "height": 2.3358,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 18.6612,
+              "y": 46.1285,
+              "width": 2.121,
+              "height": 1.5862,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_2",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 65.79115,
+              "y": 19.031200000000002,
+              "width": 1.1511,
+              "height": 2.3358,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_3",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 90.83469999999998,
+              "y": 4.1606000000000005,
+              "width": 1.7702,
+              "height": 4.0096,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_4",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 85.61745,
+              "y": 4.570100000000001,
+              "width": 1.8117,
+              "height": 3.9208,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_5",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 87.48095,
+              "y": 4.288499999999999,
+              "width": 1.7045000000000001,
+              "height": 4.0912,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_6",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 77.93175,
+              "y": 4.8896,
+              "width": 1.6803,
+              "height": 3.9388,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_7",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 87.9195,
+              "y": 40.06550000000001,
+              "width": 1.867,
+              "height": 3.9488000000000003,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_8",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 85.86565,
+              "y": 40.165850000000006,
+              "width": 2.0511,
+              "height": 3.8785,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_9",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 89.10950000000001,
+              "y": 4.06705,
+              "width": 1.6136000000000001,
+              "height": 4.3109,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "image": "/data/local-files/?d=augmented/images/floorplan_1_r04_c04_aug07.png",
+    "predictions": [
+      {
+        "model_version": "augmented_verification",
+        "result": [
+          {
+            "id": "result_0",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 62.761599999999994,
+              "y": 28.116199999999996,
+              "width": 2.1136,
+              "height": 2.268,
+              "rotation": 0,
+              "rectanglelabels": [
+                "outlet"
+              ]
+            }
+          },
+          {
+            "id": "result_1",
+            "type": "rectanglelabels",
+            "from_name": "obj",
+            "to_name": "image",
+            "value": {
+              "x": 59.5244,
+              "y": 60.2275,
+              "width": 3.056,
+              "height": 2.3382,
+              "rotation": 0,
+              "rectanglelabels": [
+                "distribution_board"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

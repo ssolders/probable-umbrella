@@ -1,0 +1,150 @@
+<View>
+  <!-- Bilden/PDF-sidan som bild -->
+  <Image name="image" value="$image" zoom="true" zoomControl="true" rotateControl="true"/>
+
+  <!-- Rita regioner -->
+  <RectangleLabels name="obj" toName="image">
+    <Label value="outlet" background="#2E86AB"/>
+    <Label value="appliance_connection" background="#1B998B"/>
+    <Label value="switch" background="#E67E22"/>
+    <Label value="light" background="#F4D03F"/>
+    <Label value="junction_box" background="#7D3C98"/>
+    <Label value="distribution_board" background="#34495E"/>
+    <Label value="communication" background="#16A085"/>
+    <Label value="safety" background="#C0392B"/>
+    <Label value="other" background="#95A5A6"/>
+  </RectangleLabels>
+
+  <!-- Attribut per region -->
+  <View visibleWhen="region-selected">
+    <Header value="Attribut (per markerat objekt)"/>
+
+    <Header value="Installation Type / Installationstyp" size="5"/>
+    <Choices name="installation_type" toName="image" perRegion="true" choice="single">
+      <Choice value="recessed_infällt"/>
+      <Choice value="surface_utanpåliggande"/>
+      <Choice value="concealed_dolt"/>
+      <Choice value="floor_golv"/>
+      <Choice value="ceiling_tak"/>
+      <Choice value="unknown"/>
+    </Choices>
+
+    <Header value="Outlet Count / Antal uttag" size="5"/>
+    <Choices name="outlet_count" toName="image" perRegion="true" choice="single">
+      <Choice value="1"/>
+      <Choice value="2"/>
+      <Choice value="3"/>
+      <Choice value="4"/>
+      <Choice value="unknown"/>
+    </Choices>
+
+    <Header value="Control Type / Styrning" size="5"/>
+    <Choices name="control_type" toName="image" perRegion="true" choice="single">
+      <Choice value="unswitched_konstant"/>
+      <Choice value="switched_styrt"/>
+      <Choice value="relay_controlled_relästyrt"/>
+      <Choice value="dimmable_dimbar"/>
+      <Choice value="unknown"/>
+    </Choices>
+
+    <Header value="Phase Type / Fastyp" size="5"/>
+    <Choices name="phase_type" toName="image" perRegion="true" choice="single">
+      <Choice value="1~_single_phase"/>
+      <Choice value="3~_three_phase"/>
+      <Choice value="unknown"/>
+    </Choices>
+
+    <Header value="Polarity / Polaritet" size="5"/>
+    <Choices name="polarity" toName="image" perRegion="true" choice="single">
+      <Choice value="1P"/>
+      <Choice value="2P"/>
+      <Choice value="3P"/>
+      <Choice value="4P"/>
+      <Choice value="unknown"/>
+    </Choices>
+
+    <Header value="Current Rating / Märkström" size="5"/>
+    <Choices name="current_rating" toName="image" perRegion="true" choice="single">
+      <Choice value="6A"/>
+      <Choice value="10A"/>
+      <Choice value="13A"/>
+      <Choice value="16A"/>
+      <Choice value="20A"/>
+      <Choice value="25A"/>
+      <Choice value="unknown"/>
+    </Choices>
+
+    <Header value="IP Rating / Kapslingsklass" size="5"/>
+    <Choices name="ip_rating" toName="image" perRegion="true" choice="single">
+      <Choice value="IP20"/>
+      <Choice value="IP21"/>
+      <Choice value="IP44"/>
+      <Choice value="IP54"/>
+      <Choice value="IP65"/>
+      <Choice value="unknown"/>
+    </Choices>
+
+    <Header value="Grounding / Jordning" size="5"/>
+    <Choices name="grounding_type" toName="image" perRegion="true" choice="single">
+      <Choice value="grounded_jordat"/>
+      <Choice value="ungrounded_ojordat"/>
+      <Choice value="unknown"/>
+    </Choices>
+
+    <Header value="Load Type / Lasttyp" size="5"/>
+    <Choices name="load_type" toName="image" perRegion="true" choice="single">
+      <Choice value="normal"/>
+      <Choice value="high_load"/>
+      <Choice value="unknown"/>
+    </Choices>
+
+    <Header value="Function / Funktion" size="5"/>
+    <Choices name="function_normalized" toName="image" perRegion="true" choice="single">
+      <Choice value="general_allmänt"/>
+      <Choice value="cleaning_städ"/>
+      <Choice value="microwave_mikro"/>
+      <Choice value="coffee_kaffe"/>
+      <Choice value="dishwasher_diskmaskin"/>
+      <Choice value="fridge_kyl"/>
+      <Choice value="freezer_frys"/>
+      <Choice value="fridge_freezer_kf"/>
+      <Choice value="oven_ugn"/>
+      <Choice value="hob_häll"/>
+      <Choice value="hood_fläkt"/>
+      <Choice value="washing_machine_tvättmaskin"/>
+      <Choice value="tumble_dryer_torktumlare"/>
+      <Choice value="dryer_cabinet_torkskåp"/>
+      <Choice value="water_heater_vvb"/>
+      <Choice value="heat_pump_vp"/>
+      <Choice value="circulation_pump_cp"/>
+      <Choice value="bathroom_heater_handdukstork"/>
+      <Choice value="lighting_belysning"/>
+      <Choice value="exterior_utomhus"/>
+      <Choice value="garage_garage"/>
+      <Choice value="network_data"/>
+      <Choice value="tv"/>
+      <Choice value="telecom_tele"/>
+      <Choice value="unknown"/>
+    </Choices>
+
+    <Header value="Raw Code / Råkod" size="5"/>
+    <TextArea name="raw_code" toName="image" perRegion="true"
+      rows="2" editable="true"
+      placeholder="Skriv exakt text/kod från ritningen, t.ex. DM, S, EA, 16A/8N, RS…"/>
+
+    <Header value="Device ID / Enhets-ID" size="5"/>
+    <TextArea name="device_id" toName="image" perRegion="true"
+      rows="1" editable="true"
+      placeholder="Unikt ID för denna enhet, t.ex. TT1, DM2, S3…"/>
+
+    <Header value="Controlled Devices / Styrda enheter" size="5"/>
+    <TextArea name="controlled_devices" toName="image" perRegion="true"
+      rows="1" editable="true"
+      placeholder="Kommaseparerade device_id som styrs av denna, t.ex. TT1, DM2"/>
+
+    <Header value="Notes / Anteckningar" size="5"/>
+    <TextArea name="notes" toName="image" perRegion="true"
+      rows="2" editable="true"
+      placeholder="Anteckningar (t.ex. '8N', '16A/8N', 'grupp G12', 'placerad över bänk')"/>
+  </View>
+</View>

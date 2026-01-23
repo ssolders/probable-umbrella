@@ -1,0 +1,9 @@
+outlet
+appliance_connection
+switch
+light
+junction_box
+distribution_board
+communication
+safety
+other

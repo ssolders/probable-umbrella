@@ -20,6 +20,7 @@ def train(
     batch: int = 16,
     name: str = "blueprint-symbols",
     resume: bool = False,
+    device: str = "mps",
 ):
     """
     Train YOLOv8 model on blueprint symbol dataset.
@@ -32,6 +33,7 @@ def train(
         batch: Batch size
         name: Name for this training run
         resume: Resume from last checkpoint
+        device: Device to train on (mps for Apple Silicon, cuda, cpu)
     """
     # Load pretrained model
     model_name = f"yolov8{model_size}.pt"
@@ -39,7 +41,7 @@ def train(
 
     print(f"Starting training with {model_name}")
     print(f"Data config: {data_yaml}")
-    print(f"Epochs: {epochs}, Image size: {imgsz}, Batch: {batch}")
+    print(f"Epochs: {epochs}, Image size: {imgsz}, Batch: {batch}, Device: {device}")
 
     # Train the model
     results = model.train(
@@ -48,6 +50,7 @@ def train(
         imgsz=imgsz,
         batch=batch,
         name=name,
+        device=device,
         patience=20,  # Early stopping patience
         save=True,
         save_period=10,  # Save checkpoint every 10 epochs
@@ -82,6 +85,7 @@ def main():
     parser.add_argument("--batch", "-b", type=int, default=16, help="Batch size")
     parser.add_argument("--name", "-n", default="blueprint-symbols", help="Run name")
     parser.add_argument("--resume", action="store_true", help="Resume from last checkpoint")
+    parser.add_argument("--device", default="mps", help="Device: mps (Apple Silicon), cuda, cpu")
 
     args = parser.parse_args()
 
@@ -93,6 +97,7 @@ def main():
         batch=args.batch,
         name=args.name,
         resume=args.resume,
+        device=args.device,
     )
 
 

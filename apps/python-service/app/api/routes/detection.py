@@ -1,4 +1,5 @@
 import io
+import logging
 
 import fitz
 from fastapi import APIRouter, Depends, File, HTTPException, UploadFile
@@ -7,6 +8,8 @@ from PIL import Image
 from app.api.dependencies import get_detector
 from app.core.detector import Detector
 from app.models.schemas import DetectionResponse, ErrorResponse
+
+logger = logging.getLogger(__name__)
 
 router = APIRouter()
 
@@ -73,6 +76,8 @@ async def analyze_image(
             )
 
     try:
+        logger.info("Analysis started: %s", filename)
+
         file_bytes = await file.read()
 
         if len(file_bytes) == 0:
@@ -87,6 +92,27 @@ async def analyze_image(
             image_bytes = file_bytes
 
         result = await detector.detect(image_bytes)
+
+        logger.info(
+            "Analysis complete: %s (%.1fms, %d detections)",
+            filename,
+            result.processing_time_ms,
+            len(result.detections),
+        )
+
+        for i, det in enumerate(result.detections):
+            logger.info(
+                "Detection %d: label=%s, class_id=%d, confidence=%.3f, bbox=(x=%.4f, y=%.4f, w=%.4f, h=%.4f)",
+                i,
+                det.label,
+                det.class_id,
+                det.confidence,
+                det.bounding_box.x,
+                det.bounding_box.y,
+                det.bounding_box.width,
+                det.bounding_box.height,
+            )
+
         return result
 
     except HTTPException:
