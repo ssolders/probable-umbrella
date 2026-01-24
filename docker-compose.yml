@@ -4,10 +4,13 @@ services:
       context: ./apps/python-service
       dockerfile: Dockerfile
     container_name: probable-umbrella-detection
+    env_file:
+      - .env
     environment:
       MODEL_NAME: best.pt
       MODELS_DIR: /app/models
       CONFIDENCE_THRESHOLD: "0.25"
+      CLASSIFY_ATTRIBUTES: "false"
     ports:
       - "5001:5001"
     volumes:

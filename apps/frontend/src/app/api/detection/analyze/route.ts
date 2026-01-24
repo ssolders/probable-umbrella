@@ -18,7 +18,11 @@ export async function POST(request: NextRequest) {
     const forwardFormData = new FormData();
     forwardFormData.append("file", file);
 
-    const response = await fetch(`${PYTHON_SERVICE_URL}/api/detection/analyze`, {
+    // Forward query parameters to the Python backend
+    const queryString = request.nextUrl.search;
+    const backendUrl = `${PYTHON_SERVICE_URL}/api/detection/analyze${queryString}`;
+
+    const response = await fetch(backendUrl, {
       method: "POST",
       body: forwardFormData,
     });

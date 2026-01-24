@@ -8,9 +8,26 @@ from PIL import Image
 from ultralytics import YOLO
 
 from app.config import settings
-from app.models.schemas import BoundingBox, Detection, DetectionResponse
+from app.models.schemas import (
+    BoundingBox,
+    ComponentAttributes,
+    Detection,
+    DetectionResponse,
+)
 
 logger = logging.getLogger(__name__)
+
+# Lazy import for OCR pipeline to avoid slow startup
+_ocr_pipeline = None
+
+
+def _get_ocr_pipeline():
+    """Get or initialize the OCR pipeline (lazy loading)."""
+    global _ocr_pipeline
+    if _ocr_pipeline is None:
+        from app.core.ocr_pipeline import get_ocr_pipeline
+        _ocr_pipeline = get_ocr_pipeline()
+    return _ocr_pipeline
 
 
 def _resolve_models_path() -> Path:
@@ -47,7 +64,9 @@ class Detector:
     def is_loaded(self) -> bool:
         return self.model is not None
 
-    def _detect_sync(self, image: Image.Image) -> tuple[list[Detection], float]:
+    def _detect_sync(
+        self, image: Image.Image, classify_attrs: bool = False
+    ) -> tuple[list[Detection], float]:
         if self.model is None:
             raise RuntimeError("Model not loaded")
 
@@ -67,20 +86,9 @@ class Detector:
 
         if results and len(results) > 0:
             result = results[0]
-
-            # Log all available attributes on the result
-            logger.info("YOLO result attributes: %s", dir(result))
-            logger.info("YOLO result.names: %s", result.names)
-
             boxes = result.boxes
 
             if boxes is not None:
-                # Log all available attributes on boxes
-                logger.info("YOLO boxes attributes: %s", dir(boxes))
-                if len(boxes) > 0:
-                    box = boxes[0]
-                    logger.info("Single box attributes: %s", dir(box))
-                    logger.info("Single box data: %s", box.data if hasattr(box, 'data') else 'N/A')
                 img_height, img_width = img_array.shape[:2]
 
                 for i in range(len(boxes)):
@@ -104,12 +112,23 @@ class Detector:
                             width=round(width_norm, 4),
                             height=round(height_norm, 4)
                         ),
-                        class_id=class_id
+                        class_id=class_id,
+                        attributes=None,
                     ))
+
+        # Run OCR pipeline for attribute extraction if enabled
+        if classify_attrs and detections:
+            try:
+                ocr_pipeline = _get_ocr_pipeline()
+                detections = ocr_pipeline.process(image, detections)
+            except Exception as e:
+                logger.warning("OCR pipeline failed, continuing without attributes: %s", str(e)[:200])
 
         return detections, processing_time
 
-    async def detect(self, image_bytes: bytes) -> DetectionResponse:
+    async def detect(
+        self, image_bytes: bytes, classify_attributes: bool | None = None
+    ) -> DetectionResponse:
         image = Image.open(__import__("io").BytesIO(image_bytes))
 
         if image.mode != "RGB":
@@ -117,9 +136,16 @@ class Detector:
 
         width, height = image.size
 
+        # Use config default if not specified
+        classify_attrs = (
+            classify_attributes
+            if classify_attributes is not None
+            else settings.classify_attributes
+        )
+
         loop = asyncio.get_event_loop()
         detections, processing_time = await loop.run_in_executor(
-            None, self._detect_sync, image
+            None, self._detect_sync, image, classify_attrs
         )
 
         return DetectionResponse(

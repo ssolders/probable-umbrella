@@ -2,7 +2,7 @@ import io
 import logging
 
 import fitz
-from fastapi import APIRouter, Depends, File, HTTPException, UploadFile
+from fastapi import APIRouter, Depends, File, HTTPException, Query, UploadFile
 from PIL import Image
 
 from app.api.dependencies import get_detector
@@ -57,6 +57,10 @@ def is_pdf(content_type: str, filename: str) -> bool:
 )
 async def analyze_image(
     file: UploadFile = File(...),
+    classify_attributes: bool = Query(
+        default=False,
+        description="Whether to classify detailed attributes for each detection using Vision LLM",
+    ),
     detector: Detector = Depends(get_detector),
 ) -> DetectionResponse:
     if not detector.is_loaded():
@@ -76,7 +80,7 @@ async def analyze_image(
             )
 
     try:
-        logger.info("Analysis started: %s", filename)
+        logger.info("Analysis started: %s (classify_attributes=%s)", filename, classify_attributes)
 
         file_bytes = await file.read()
 
@@ -91,7 +95,7 @@ async def analyze_image(
         else:
             image_bytes = file_bytes
 
-        result = await detector.detect(image_bytes)
+        result = await detector.detect(image_bytes, classify_attributes=classify_attributes)
 
         logger.info(
             "Analysis complete: %s (%.1fms, %d detections)",
