@@ -116,6 +116,10 @@ class Detector:
                         attributes=None,
                     ))
 
+        # Suppress overlapping cross-class detections (e.g. outlet ghost
+        # on top of a switch). Keep the higher-confidence detection.
+        detections = self._cross_class_nms(detections, iou_threshold=0.3)
+
         # Run OCR pipeline for attribute extraction if enabled
         if classify_attrs and detections:
             try:
@@ -125,6 +129,51 @@ class Detector:
                 logger.warning("OCR pipeline failed, continuing without attributes: %s", str(e)[:200])
 
         return detections, processing_time
+
+    @staticmethod
+    def _cross_class_nms(
+        detections: list[Detection], iou_threshold: float = 0.3
+    ) -> list[Detection]:
+        """Remove lower-confidence detection when two different classes overlap.
+
+        Standard YOLO NMS only suppresses within the same class. This handles
+        cases like a switch location also triggering a false outlet detection.
+        """
+        if len(detections) <= 1:
+            return detections
+
+        def iou(a: BoundingBox, b: BoundingBox) -> float:
+            x1 = max(a.x, b.x)
+            y1 = max(a.y, b.y)
+            x2 = min(a.x + a.width, b.x + b.width)
+            y2 = min(a.y + a.height, b.y + b.height)
+            inter = max(0, x2 - x1) * max(0, y2 - y1)
+            area_a = a.width * a.height
+            area_b = b.width * b.height
+            union = area_a + area_b - inter
+            return inter / union if union > 0 else 0
+
+        # Sort by confidence descending
+        sorted_dets = sorted(detections, key=lambda d: d.confidence, reverse=True)
+        keep: list[Detection] = []
+
+        for det in sorted_dets:
+            suppressed = False
+            for kept in keep:
+                if det.class_id != kept.class_id:
+                    if iou(det.bounding_box, kept.bounding_box) > iou_threshold:
+                        suppressed = True
+                        break
+            if not suppressed:
+                keep.append(det)
+
+        if len(keep) < len(detections):
+            logger.info(
+                "Cross-class NMS removed %d overlapping detections",
+                len(detections) - len(keep),
+            )
+
+        return keep
 
     async def detect(
         self, image_bytes: bytes, classify_attributes: bool | None = None

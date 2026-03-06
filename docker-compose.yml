@@ -10,11 +10,12 @@ services:
       MODEL_NAME: best.pt
       MODELS_DIR: /app/models
       CONFIDENCE_THRESHOLD: "0.25"
-      CLASSIFY_ATTRIBUTES: "false"
+      CLASSIFY_ATTRIBUTES: "true"
     ports:
       - "5001:5001"
     volumes:
       - ./runs/detect/blueprint-symbols-v23/weights:/app/models
+      - ./apps/python-service/training/data/classifier_dataset/model:/app/training/data/classifier_dataset/model
     healthcheck:
       test: ["CMD", "curl", "-f", "http://localhost:5001/api/health"]
       interval: 30s

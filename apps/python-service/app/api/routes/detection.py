@@ -58,8 +58,8 @@ def is_pdf(content_type: str, filename: str) -> bool:
 async def analyze_image(
     file: UploadFile = File(...),
     classify_attributes: bool = Query(
-        default=False,
-        description="Whether to classify detailed attributes for each detection using Vision LLM",
+        default=True,
+        description="Whether to classify detailed attributes (raw_code via CNN, numeric fields via OCR)",
     ),
     detector: Detector = Depends(get_detector),
 ) -> DetectionResponse:

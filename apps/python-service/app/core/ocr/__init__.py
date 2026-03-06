@@ -1,5 +1,7 @@
 """OCR package for extracting text attributes from electrical blueprints."""
 
+from __future__ import annotations
+
 from app.core.ocr.preprocessor import OCRPreprocessor
 from app.core.ocr.text_detector import TextDetector, TextDetection
 from app.core.ocr.raw_code_classifier import RawCodeClassifier, RAW_CODE_MAP

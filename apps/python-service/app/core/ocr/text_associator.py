@@ -1,5 +1,7 @@
 """Associate parsed text with nearest detected symbol."""
 
+from __future__ import annotations
+
 import math
 from dataclasses import dataclass
 
@@ -45,17 +47,18 @@ class TextAssociator:
     def __init__(
         self,
         max_distance_px: int = 300,
-        prefer_below_right: bool = True,
+        prefer_above: bool = True,
     ):
         """
         Initialize text associator.
 
         Args:
             max_distance_px: Maximum distance to associate text with symbol
-            prefer_below_right: Prefer text that is below or to the right of symbol
+            prefer_above: Prefer text above or to left/right of symbol
+                          (Swedish floorplans typically place codes above)
         """
         self.max_distance_px = max_distance_px
-        self.prefer_below_right = prefer_below_right
+        self.prefer_above = prefer_above
 
     def associate(
         self,
@@ -64,6 +67,9 @@ class TextAssociator:
     ) -> dict[int, list[AssociatedText]]:
         """
         Associate each text item with nearest detection.
+
+        Uses detection-size-relative max distance: 3x the detection's
+        larger dimension, clamped to self.max_distance_px.
 
         Args:
             detections: List of detection info with pixel coordinates
@@ -87,12 +93,15 @@ class TextAssociator:
                     (text_item.center_x, text_item.center_y),
                 )
 
-                if distance > self.max_distance_px:
+                # Tighter association: 3x detection size, capped at max
+                det_size = max(det.width, det.height)
+                effective_max = min(det_size * 3, self.max_distance_px)
+                if distance > effective_max:
                     continue
 
                 # Calculate association score
                 score = self._association_score(
-                    det, text_item, distance
+                    det, text_item, distance, effective_max
                 )
 
                 if score > best_score:
@@ -127,25 +136,28 @@ class TextAssociator:
         det: DetectionWithBox,
         text: ParsedTextWithLocation,
         distance: float,
+        effective_max: float | None = None,
     ) -> float:
         """
         Calculate score for associating text with detection.
 
         Higher score = better association.
         """
+        max_dist = effective_max or self.max_distance_px
         # Base score from inverse distance
-        distance_score = 1.0 - (distance / self.max_distance_px)
+        distance_score = 1.0 - (distance / max_dist)
 
-        # Direction bonus (prefer text below or to the right)
+        # Direction bonus — Swedish floorplans place codes above or
+        # to the upper-left/upper-right of the symbol
         direction_bonus = 0.0
-        if self.prefer_below_right:
+        if self.prefer_above:
             dx = text.center_x - det.center_x
             dy = text.center_y - det.center_y
 
-            if dx > 0:  # Text is to the right
-                direction_bonus += 0.1
-            if dy > 0:  # Text is below
-                direction_bonus += 0.1
+            if dy < 0:  # Text is above
+                direction_bonus += 0.15
+            if abs(dx) < det.width:  # Text is roughly aligned horizontally
+                direction_bonus += 0.05
 
         # Size ratio bonus (prefer similarly-sized text)
         det_size = max(det.width, det.height)

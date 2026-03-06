@@ -1,5 +1,7 @@
 """Extract text regions around detected symbols."""
 
+from __future__ import annotations
+
 from dataclasses import dataclass
 
 import cv2
@@ -57,7 +59,7 @@ class ROIExtractor:
         self.expansion_ratio = expansion_ratio
         self.max_distance_px = max_distance_px
         self.min_roi_size = min_roi_size
-        self.search_directions = search_directions or ["right", "below", "above"]
+        self.search_directions = search_directions or ["right", "below", "above", "left"]
 
     def extract_text_rois(
         self,

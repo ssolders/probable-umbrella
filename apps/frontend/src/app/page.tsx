@@ -16,7 +16,7 @@ type AnalysisState =
 export default function Home() {
   const [state, setState] = useState<AnalysisState>({ status: "idle" });
   const [isDragOver, setIsDragOver] = useState(false);
-  const [classifyAttributes, setClassifyAttributes] = useState(false);
+  const [classifyAttributes, setClassifyAttributes] = useState(true);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const handleFile = useCallback(async (file: File) => {
@@ -523,7 +523,10 @@ function DetectionOverlay({
               fontSize={imageWidth * 0.015}
               fontWeight="bold"
             >
-              {detection.label} ({(detection.confidence * 100).toFixed(0)}%)
+              {detection.attributes?.raw_code
+                ? `${detection.label} - ${detection.attributes.raw_code}`
+                : detection.label}{" "}
+              ({(detection.confidence * 100).toFixed(0)}%)
             </text>
           </g>
         );

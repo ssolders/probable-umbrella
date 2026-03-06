@@ -1,5 +1,7 @@
 """Classify short electrical codes from OCR text."""
 
+from __future__ import annotations
+
 import logging
 import re
 from pathlib import Path

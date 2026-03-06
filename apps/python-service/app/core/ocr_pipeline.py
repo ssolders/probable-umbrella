@@ -1,10 +1,13 @@
 """Main OCR pipeline orchestrator for attribute extraction."""
 
+from __future__ import annotations
+
 import logging
 
 import numpy as np
 from PIL import Image
 
+from app.core.ocr.code_classifier import CodeClassifier, get_code_classifier
 from app.core.ocr.preprocessor import OCRPreprocessor
 from app.core.ocr.raw_code_classifier import RawCodeClassifier
 from app.core.ocr.roi_extractor import DetectionInfo, ROIExtractor
@@ -26,8 +29,8 @@ class OCRPipeline:
     def __init__(
         self,
         expansion_ratio: float = 0.5,
-        max_distance_px: int = 300,  # Increased for larger images
-        min_ocr_confidence: float = 0.2,  # Lowered to catch small text
+        max_distance_px: int = 150,
+        min_ocr_confidence: float = 0.4,
     ):
         """
         Initialize OCR pipeline components.
@@ -44,6 +47,7 @@ class OCRPipeline:
         self.preprocessor = OCRPreprocessor()
         self.text_detector = TextDetector()
         self.raw_code_classifier = RawCodeClassifier()
+        self.code_classifier = get_code_classifier()
         self.text_parser = TextParser()
         self.text_associator = TextAssociator(max_distance_px=max_distance_px)
         self.min_ocr_confidence = min_ocr_confidence
@@ -86,12 +90,22 @@ class OCRPipeline:
             img_height,
         )
 
-        # Run OCR on full image first, then filter by proximity
+        # Step 1: Classify raw_code using CNN if model is available
+        cnn_raw_codes: dict[int, tuple[str | None, float]] = {}
+        if self.code_classifier.is_model_loaded:
+            cnn_raw_codes = self._classify_codes_with_cnn(
+                img_array, detections, img_width, img_height
+            )
+            for i, (code, conf) in cnn_raw_codes.items():
+                if code:
+                    logger.info(
+                        "CNN classified detection %d: raw_code=%s (conf=%.2f)",
+                        i, code, conf,
+                    )
+
+        # Step 2: Run OCR for numeric fields (height, current, phase, device_id)
         all_text_detections = self._detect_text_in_image(img_array)
         logger.info("Found %d total text regions", len(all_text_detections))
-        for td in all_text_detections[:30]:
-            logger.info("  OCR found: '%s' (conf=%.2f) at (%.0f, %.0f)",
-                       td.text, td.confidence, td.center[0], td.center[1])
 
         # Filter to only text near detections
         all_text_detections = self._filter_text_near_detections(
@@ -100,22 +114,14 @@ class OCRPipeline:
         logger.info("Filtered to %d text regions near detections", len(all_text_detections))
 
         # Secondary pass: detect single chars around each detection
-        single_char_detections = self._detect_single_chars_around_detections(
-            img_array, detections, img_width, img_height
-        )
-        if single_char_detections:
-            logger.info("Found %d single char detections", len(single_char_detections))
-            for td in single_char_detections:
-                logger.debug("  Single char: '%s' (conf=%.2f) at (%.0f, %.0f)",
-                            td.text, td.confidence, td.center[0], td.center[1])
-
-        # Merge single char detections with full-image detections
-        all_text_detections.extend(single_char_detections)
-
-        # Log sample of detected texts for debugging
-        for i, td in enumerate(all_text_detections[:20]):
-            logger.debug("OCR text %d: '%s' (conf=%.2f) at (%.0f, %.0f)",
-                        i, td.text, td.confidence, td.center[0], td.center[1])
+        # Skip if CNN classifier handled raw_code
+        if not self.code_classifier.is_model_loaded:
+            single_char_detections = self._detect_single_chars_around_detections(
+                img_array, detections, img_width, img_height
+            )
+            if single_char_detections:
+                logger.info("Found %d single char detections", len(single_char_detections))
+            all_text_detections.extend(single_char_detections)
 
         # Parse all detected text
         parsed_texts = self._parse_text_detections(all_text_detections)
@@ -139,17 +145,26 @@ class OCRPipeline:
         # Log associations for debugging
         for det_idx, parsed in merged.items():
             if parsed.raw_code or parsed.device_id or parsed.height_ofg_mm:
-                logger.info("Detection %d associated with: raw_code=%s, device_id=%s, height=%s",
+                logger.info("Detection %d OCR associated: raw_code=%s, device_id=%s, height=%s",
                            det_idx, parsed.raw_code, parsed.device_id, parsed.height_ofg_mm)
 
-        # Update detection attributes
+        # Update detection attributes — CNN raw_code takes priority over OCR
         updated_detections = []
         for i, det in enumerate(detections):
-            if i in merged:
-                parsed = merged[i]
+            parsed = merged.get(i)
+            cnn_code, cnn_conf = cnn_raw_codes.get(i, (None, 0.0))
+
+            if parsed:
+                # If CNN provided raw_code, override OCR result
+                if cnn_code:
+                    parsed.raw_code = cnn_code
+                attributes = self._create_attributes(det, parsed)
+            elif cnn_code:
+                # CNN found a code but OCR found nothing else
+                from app.core.ocr.text_parser import ParsedText
+                parsed = ParsedText(raw_text="", raw_code=cnn_code)
                 attributes = self._create_attributes(det, parsed)
             else:
-                # Keep existing attributes or create default
                 attributes = det.attributes or ComponentAttributes()
 
             updated_detections.append(
@@ -163,6 +178,46 @@ class OCRPipeline:
             )
 
         return updated_detections
+
+    def _classify_codes_with_cnn(
+        self,
+        img_array: np.ndarray,
+        detections: list[Detection],
+        img_width: int,
+        img_height: int,
+    ) -> dict[int, tuple[str | None, float]]:
+        """Classify raw_code for each detection using the CNN model.
+
+        Extracts an expanded crop (1.8x) around each detection and runs it
+        through the MobileNetV3-Small classifier.
+        """
+        results: dict[int, tuple[str | None, float]] = {}
+        expansion_factor = 1.8
+
+        for i, det in enumerate(detections):
+            x = int(det.bounding_box.x * img_width)
+            y = int(det.bounding_box.y * img_height)
+            w = int(det.bounding_box.width * img_width)
+            h = int(det.bounding_box.height * img_height)
+
+            # Expand crop around detection center
+            cx, cy = x + w // 2, y + h // 2
+            crop_size = int(max(w, h) * expansion_factor)
+            half = crop_size // 2
+
+            x1 = max(0, cx - half)
+            y1 = max(0, cy - half)
+            x2 = min(img_width, cx + half)
+            y2 = min(img_height, cy + half)
+
+            crop = img_array[y1:y2, x1:x2]
+            if crop.size == 0:
+                continue
+
+            code, conf = self.code_classifier.classify_crop(crop)
+            results[i] = (code, conf)
+
+        return results
 
     def _detect_text_in_image(self, img_array: np.ndarray) -> list:
         """Detect all text in the image."""
@@ -180,9 +235,12 @@ class OCRPipeline:
         detections: list[Detection],
         img_width: int,
         img_height: int,
-        max_distance_px: int = 300,
     ) -> list:
-        """Filter text detections to only those near symbol detections."""
+        """Filter text detections to only those near symbol detections.
+
+        Uses detection-size-relative distance: 3x the detection's larger
+        dimension, capped at the pipeline's max_distance_px.
+        """
         import math
 
         filtered = []
@@ -190,16 +248,18 @@ class OCRPipeline:
         for td in text_detections:
             text_cx, text_cy = td.center
 
-            # Check if near any detection
             for det in detections:
                 det_cx = (det.bounding_box.x + det.bounding_box.width / 2) * img_width
                 det_cy = (det.bounding_box.y + det.bounding_box.height / 2) * img_height
+                det_size = max(det.bounding_box.width * img_width,
+                               det.bounding_box.height * img_height)
+                effective_max = min(det_size * 3, self.text_associator.max_distance_px)
 
                 distance = math.sqrt((text_cx - det_cx) ** 2 + (text_cy - det_cy) ** 2)
 
-                if distance <= max_distance_px:
+                if distance <= effective_max:
                     filtered.append(td)
-                    break  # Don't add same text multiple times
+                    break
 
         return filtered
 
@@ -220,16 +280,16 @@ class OCRPipeline:
         all_chars: list[TextDetection] = []
         seen_keys: set[str] = set()
 
-        # Small region around each detection (100px expansion)
-        expansion_px = 100
-
         for det in detections:
             x = int(det.bounding_box.x * img_width)
             y = int(det.bounding_box.y * img_height)
             w = int(det.bounding_box.width * img_width)
             h = int(det.bounding_box.height * img_height)
 
-            # Region around detection
+            # Expand by 1.5x the detection size (tighter than old 100px fixed)
+            det_size = max(w, h)
+            expansion_px = int(det_size * 1.5)
+
             x1 = max(0, x - expansion_px)
             y1 = max(0, y - expansion_px)
             x2 = min(img_width, x + w + expansion_px)
@@ -238,7 +298,7 @@ class OCRPipeline:
             try:
                 chars = self.text_detector.detect_single_chars_in_region(
                     img_array, x1, y1, x2 - x1, y2 - y1,
-                    min_confidence=0.2  # Lower threshold
+                    min_confidence=0.4
                 )
 
                 for char in chars:
@@ -335,28 +395,36 @@ class OCRPipeline:
     def _parse_text_detections(
         self, text_detections: list
     ) -> list[ParsedTextWithLocation]:
-        """Parse and classify all detected text."""
+        """Parse and classify all detected text.
+
+        When the CNN model is loaded, OCR is only used for numeric fields
+        (height, current, phase, device_id). raw_code classification is
+        handled entirely by the CNN — OCR-derived raw_codes are stripped
+        to prevent false positives from noisy blueprint text.
+        """
+        cnn_handles_raw_code = self.code_classifier.is_model_loaded
         parsed_texts: list[ParsedTextWithLocation] = []
 
         for text_det in text_detections:
             # Parse structured text
             parsed = self.text_parser.parse(text_det.text)
 
-            # Classify raw code if found
-            if parsed.raw_code:
-                meaning, confidence = self.raw_code_classifier.classify(parsed.raw_code)
-                if meaning:
-                    # Use normalized version for storage
-                    parsed.raw_code = self.raw_code_classifier._normalize(parsed.raw_code)
-                else:
-                    # Clear invalid raw_code that doesn't match our dictionary
-                    parsed.raw_code = None
+            if cnn_handles_raw_code:
+                # CNN is the sole authority for raw_code — clear any
+                # OCR-derived raw_code to avoid false positives
+                parsed.raw_code = None
             else:
-                # Try to classify the full text as a raw code
-                meaning, confidence = self.raw_code_classifier.classify(text_det.text)
-                if meaning and confidence >= 0.7:
-                    # Use normalized version for storage
-                    parsed.raw_code = self.raw_code_classifier._normalize(text_det.text)
+                # Fallback: use dictionary-based classification on OCR text
+                if parsed.raw_code:
+                    meaning, confidence = self.raw_code_classifier.classify(parsed.raw_code)
+                    if meaning:
+                        parsed.raw_code = self.raw_code_classifier._normalize(parsed.raw_code)
+                    else:
+                        parsed.raw_code = None
+                else:
+                    meaning, confidence = self.raw_code_classifier.classify(text_det.text)
+                    if meaning and confidence >= 0.7:
+                        parsed.raw_code = self.raw_code_classifier._normalize(text_det.text)
 
             parsed_texts.append(
                 ParsedTextWithLocation(
@@ -381,8 +449,7 @@ class OCRPipeline:
         # Get raw code meaning
         raw_code_meaning = None
         if parsed.raw_code:
-            meaning, _ = self.raw_code_classifier.classify(parsed.raw_code)
-            raw_code_meaning = meaning
+            raw_code_meaning = self.code_classifier.get_code_meaning(parsed.raw_code)
 
         # Map raw code meaning to function if not already set
         function = existing.function
